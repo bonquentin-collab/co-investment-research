@@ -664,14 +664,21 @@ phénomène cité en illustration.
 ### 4.1 Investisseurs institutionnels : fonds de pension et assureurs
 
 **Niveau de preuve.** Établi pour l'existence d'un écart d'allocation au capital-risque entre
-l'Europe et les États-Unis (l'ordre de grandeur, pas les chiffres précis) et pour le mécanisme
-réglementaire Solvency II lui-même, qui est codifié et documenté. Plausible mais peu étayé pour le
-lien causal entre ce cadre réglementaire et le déficit de financement de croissance observé :
-aucune étude du corpus n'isole cet effet des autres facteurs plausibles, et le seul test empirique
-disponible — le Mansion House Compact britannique, présenté plus bas — suggère que lever les
-freins réglementaires seuls ne suffit pas. Contesté pour l'attribution spécifique du frein pesant
-sur les fonds de pension à la réglementation européenne elle-même : il s'agit en réalité, comme
-détaillé ci-dessous, de règles nationales hétérogènes et non de la directive IORP II.
+l'Europe et les États-Unis et pour le mécanisme réglementaire Solvency II lui-même, qui est codifié
+et documenté — **mais l'ordre de grandeur précis de cet écart doit être nuancé** : selon la donnée
+BCE la plus récente et la mieux sourcée du corpus (cf. 4.1bis ci-dessous), l'écart spécifique
+d'allocation des fonds de pension au capital-risque serait plus proche d'un facteur 3 (0,03 % contre
+0,01 % des actifs) que des facteurs 10 à 100 suggérés par les estimations qualitatives plus
+anciennes citées juste en dessous — sans que cela contredise les écarts plus larges (taille totale
+de l'industrie, nombre de fonds milliardaires) documentés par ailleurs dans cette note, qui portent
+sur un périmètre de mesure différent (cf. la mise en garde explicite en 4.1bis contre l'amalgame
+entre ces différentes mesures). Plausible mais peu étayé pour le lien causal entre ce cadre
+réglementaire et le déficit de financement de croissance observé : aucune étude du corpus n'isole
+cet effet des autres facteurs plausibles, et le seul test empirique disponible — le Mansion House
+Compact britannique, présenté plus bas — suggère que lever les freins réglementaires seuls ne
+suffit pas. Contesté pour l'attribution spécifique du frein pesant sur les fonds de pension à la
+réglementation européenne elle-même : il s'agit en réalité, comme détaillé ci-dessous, de règles
+nationales hétérogènes et non de la directive IORP II.
 
 **Un chiffre unique et précis d'allocation ne doit jamais être présenté comme LE niveau
 d'allocation des fonds de pension européens au capital-risque.** Même en se limitant au seul
@@ -783,6 +790,18 @@ pertinentes pour cette section, obtenues par lecture directe pour cette révisio
   aux États-Unis — un rapport d'environ 1 à 6, cohérent avec le multiple déjà cité en Section 2.3
   pour les flux annuels *(Vérifiée - source unique)*. Ce chiffre est repris et discuté plus en
   détail en Section 4.4.5, à propos de la loi de puissance des rendements du capital-risque.
+  **Mise en garde contre un amalgame entre ces différentes mesures d'écart, toutes deux issues de la
+  BCE mais de périmètres distincts** : ce facteur 6 sur la taille totale de l'industrie du
+  capital-risque (toutes catégories de LPs confondues — fonds de pension, mais aussi assureurs,
+  entités publiques, family offices) ne doit pas être lu comme la confirmation, à une échelle plus
+  large, du facteur 3 observé spécifiquement pour l'allocation propre des fonds de pension ci-dessus.
+  Les deux mesures ont des périmètres différents, et le fait que l'écart se creuse à mesure que l'on
+  passe d'une mesure étroite (allocation pension spécifique, facteur 3) à des mesures plus larges
+  (taille totale de l'industrie, facteur 6 ; nombre de fonds milliardaires selon Draghi, facteur
+  proche de 12,5, cf. 4.4.5) n'est expliqué par aucune source du corpus. Une hypothèse plausible mais
+  non vérifiée serait que d'autres catégories de LPs que les fonds de pension — non détaillées
+  séparément par la source BCE — portent l'essentiel de l'écart résiduel ; elle est signalée ici
+  comme piste, pas comme résultat établi.
 - **Adoption inégale du régime EuVECA.** Le règlement européen sur les fonds de capital-risque
   (EuVECA — *European Venture Capital Fund Regulation*, un régime de passeport européen facultatif
   pour les fonds de capital-risque, mentionné dans l'annexe législative du document de travail du
@@ -915,11 +934,15 @@ sections qui l'utilisent (5.2 notamment) y renvoient plutôt que de le répéter
 
 - **IRR (*internal rate of return*, taux de rendement interne, TRI)** : le taux d'actualisation qui
   annule la valeur actuelle nette de l'ensemble des flux de trésorerie d'un investissement (appels
-  de capital en négatif, distributions et valeur résiduelle en positif). C'est un rendement **pondéré
-  par le temps et par les montants** — une distribution précoce augmente fortement l'IRR même si le
-  multiple final est inchangé, ce qui le rend sensible au calendrier des flux, pas seulement à leur
-  montant total. C'est la métrique la plus citée dans les comparaisons Europe/États-Unis, y compris
-  dans cette note (Section 5.2), mais c'est aussi la plus facilement déformée par des pratiques de
+  de capital en négatif, distributions et valeur résiduelle en positif). C'est un rendement
+  **pondéré par les flux de trésorerie et leur calendrier** (*money-weighted return*) — une
+  distribution précoce augmente fortement l'IRR même si le multiple final est inchangé. **Point de
+  vocabulaire à ne pas confondre** : l'IRR n'est pas un *time-weighted return* (TWR, rendement
+  pondéré dans le temps, norme utilisée pour les portefeuilles cotés sous les standards GIPS) — le
+  TWR neutralise précisément l'effet du calendrier et des montants des flux, c'est-à-dire l'inverse
+  de ce que fait l'IRR. C'est la métrique la plus citée dans les comparaisons Europe/États-Unis, y
+  compris dans cette note (Section 5.2), mais c'est aussi la plus facilement déformée par des
+  pratiques de
   gestion du calendrier des flux (lignes de crédit de souscription — *subscription lines* — qui
   retardent les appels de capital effectifs des investisseurs pour améliorer artificiellement l'IRR
   affiché, sans changer le multiple réel restitué).
@@ -1040,15 +1063,27 @@ différences méthodologiques identifiables permettent d'expliquer une partie de
   l'écart observé sans qu'il s'agisse d'une différence de création de valeur sous-jacente
   *(Vérifiée - source unique)*.
 
+**Une réserve à ne pas passer sous silence : l'ampleur de l'écart reste disproportionnée par rapport
+à l'explication avancée.** Si le choix de fenêtre temporelle (agrégation depuis l'origine contre
+fenêtre glissante récente) expliquait à lui seul l'essentiel de la contradiction, on s'attendrait à
+ce que la fenêtre la plus longue publiée par Cambridge Associates (20 ans) se rapproche
+progressivement du résultat Lerner à mesure que la fenêtre s'allonge. Ce n'est que très partiellement
+le cas : l'écart à 20 ans reste minime (12,87 % contre 13,03 %, soit 0,16 point en faveur des
+États-Unis) alors que l'écart Lerner est massif (8,6 % contre 14,6 %, soit 6 points). **Ce residuum
+inexpliqué doit être signalé explicitement plutôt que passé sous silence** : l'hypothèse de fenêtre
+temporelle apporte un élément de réponse plausible, mais elle ne suffit manifestement pas, à elle
+seule, à rendre compte de l'ordre de grandeur de l'écart observé.
+
 **Verdict retenu pour cette note** : cette contradiction reste **non tranchée** — aucune des
 explications ci-dessus n'a pu être quantifiée précisément pour rendre compte de la totalité de
-l'écart entre les deux jeux de données — mais elle est **mieux comprise** : il ne s'agit
-vraisemblablement pas de deux mesures contradictoires d'un même fait, mais de deux mesures
-répondant à des questions légèrement différentes (rendement moyen historique cumulé toutes cohortes
-confondues, contre rendement net sur fenêtre récente glissante par cohorte), appliquées de surcroît
-à des échantillons de taille très différente. Le statut *[Contredite]* attribué à cette paire de
-sources en bibliographie (Section 7.4) est maintenu, avec cette qualification méthodologique
-ajoutée.
+l'écart entre les deux jeux de données, et leur ampleur combinée n'explique qu'une partie du residuum
+signalé ci-dessus — mais elle est **un peu mieux comprise** : il ne s'agit pas nécessairement de deux
+mesures contradictoires d'un même fait, mais possiblement de deux mesures répondant à des questions
+différentes (rendement moyen historique cumulé toutes cohortes confondues, contre rendement net sur
+fenêtre récente glissante par cohorte), appliquées de surcroît à des échantillons de taille très
+différente — sans que cela ne résolve entièrement, ni même majoritairement, l'écart constaté. Le
+statut *[Contredite]* attribué à cette paire de sources en bibliographie (Section 7.4) est maintenu,
+avec cette qualification méthodologique ajoutée mais non revendiquée comme une résolution.
 
 **4.4.4 L'effet de dénominateur : un mécanisme mécanique, distinct de la réglementation**
 
@@ -1112,18 +1147,31 @@ fois moins de capital sous gestion — la Banque centrale européenne chiffre l'
 fonds de capital-risque européens à environ 150 milliards d'euros contre environ 930 milliards
 d'euros aux États-Unis *(Vérifiée - source unique)* — a mécaniquement moins de tentatives, donc
 moins de chances de capter les quelques investissements qui, selon la loi de puissance documentée
-ci-dessus, génèrent l'essentiel du rendement d'un écosystème. **Ce raisonnement est logiquement
-solide et cohérent avec les données de volume disponibles, mais aucune source consultée pour cette
-note ne le formalise et ne le teste économétriquement de façon spécifique au cas européen** — il
-doit être présenté comme un mécanisme plausible et bien argumenté, pas comme un résultat démontré
-*(Plausible mais peu étayé)*. Il apporte cependant un éclairage important, absent de la version
-précédente de cette note : le chiffre Draghi (137 contre 11), même s'il n'a toujours pas pu être
-recalculé de façon indépendante malgré une nouvelle tentative pour cette révision, n'est pas
-seulement un symptôme du problème de financement documenté en Sections 2 à 4 — il pourrait être, via
+ci-dessus, génèrent l'essentiel du rendement d'un écosystème.
+
+**Deux réserves supplémentaires doivent être posées explicitement, plutôt que laissées implicites.**
+Premièrement, ce raisonnement suppose que la taille totale du capital sous gestion est un bon proxy
+du *nombre de paris indépendants* effectués par un écosystème — une hypothèse intuitive mais qui
+n'est démontrée par aucune source consultée pour cette note : un même encours peut se traduire par
+un nombre de tickets très différent selon la taille moyenne des investissements et le degré de
+concentration des fonds. Deuxièmement, et plus important : le rapport entre le facteur d'écart en
+capital sous gestion (environ 6, ci-dessus) et le facteur d'écart en nombre de fonds milliardaires
+selon Draghi (environ 12,5, soit 137 contre 11) n'est justifié par aucune source consultée — un
+écart d'intrants de facteur 6 pourrait, sous une loi de puissance à variance suffisamment élevée,
+produire un écart bien supérieur sur la queue de la distribution, mais **ce rapprochement de
+magnitudes doit être présenté comme une coïncidence non expliquée, et non comme une cohérence
+démontrée entre les deux chiffres**. Compte tenu de ces deux réserves, l'ensemble du raisonnement de
+ce paragraphe doit être lu comme un mécanisme plausible et bien argumenté, pas comme un résultat
+démontré ni même comme une cohérence numérique établie entre les chiffres cités *(Plausible mais peu
+étayé)*. Il apporte néanmoins un éclairage qualitatif utile, absent de la version précédente de
+cette note : le chiffre Draghi (137 contre 11), même s'il n'a toujours pas pu être recalculé de
+façon indépendante malgré une nouvelle tentative pour cette révision, n'est pas nécessairement
+qu'un symptôme du problème de financement documenté en Sections 2 à 4 — il pourrait aussi être, via
 ce mécanisme de loi de puissance, l'une de ses **causes auto-entretenues** : moins de grands fonds
-entraîne mécaniquement moins de succès démesurés, qui entraînent à leur tour moins de capital
-disponible pour la génération de fonds suivante (effet de réputation et de track record déjà évoqué
-en 4.1).
+pourrait entraîner mécaniquement moins de succès démesurés, qui entraîneraient à leur tour moins de
+capital disponible pour la génération de fonds suivante (effet de réputation et de track record déjà
+évoqué en 4.1) — une hypothèse de cercle vicieux cohérente avec le mécanisme décrit, mais non testée
+comme telle par une source dédiée.
 
 **4.4.6 Continuation funds et marché secondaire GP-led : une option de liquidité encore peu développée en Europe**
 
@@ -1291,6 +1339,26 @@ Les 27 régimes réglementaires et fiscaux nationaux différents — langue, dro
 fiscalité (cf. Section 3) — constituent un frein structurel distinct du simple manque de capital.
 Le think tank Bruegel a proposé, précisément pour cette raison, un « Regime 0 » d'incorporation
 paneuropéenne pour les jeunes entreprises *(Vérifiée - source unique, pour cette proposition)*.
+
+**Une mise en garde méthodologique générale, annoncée en Section 6.5 : ne pas confondre identités
+macroéconomiques et décisions microéconomiques.** Le rapport Letta présente les flux d'épargne
+européenne vers les marchés américains comme une anomalie à corriger ; le think tank Centre for
+European Reform (CER) objecte que ce flux est, pour tout ou partie, la contrepartie comptable
+ordinaire de la position d'épargnant net de l'Europe et de sa position excédentaire en compte
+courant vis-à-vis des États-Unis (cf. 6.5 pour la citation complète) — une identité macroéconomique
+de base, pas nécessairement le symptôme d'une défaillance de marché. Ce même risque de confusion
+mérite d'être signalé, par prudence méthodologique et non comme une réfutation, à propos du
+narratif du « capital qui fuit l'Europe » plus généralement mobilisé dans cette note (délocalisations
+de sièges sociaux et de cotations, Section 4.2) : un excédent d'épargne agrégé au niveau macro
+(argument CER, portant sur des flux de portefeuille) et une décision individuelle d'une entreprise
+de déplacer son siège ou sa cotation (Section 4.2, décision microéconomique motivée par la
+profondeur de marché, le coût de cotation ou l'accès à des investisseurs spécialisés) sont deux
+phénomènes économiques de nature différente, qui peuvent coexister sans que l'un explique
+mécaniquement l'autre. **Cette note ne dispose d'aucune source établissant un lien quantifié entre
+ces deux phénomènes** ; la mise en garde du CER doit donc être lue comme une leçon méthodologique
+transversale — se méfier des lectures qui présentent une identité comptable macroéconomique comme la
+preuve d'un problème microéconomique à corriger — plutôt que comme une réfutation du diagnostic de
+la Section 4.2, qui repose sur des données et des mécanismes distincts.
 
 ### 5.4 Les conflits d'intérêt structurels des producteurs du diagnostic
 
@@ -1481,10 +1549,21 @@ commercial européen structurel — une identité macroéconomique de base (l'é
 se retrouve nécessairement investie ailleurs si elle dépasse l'investissement domestique), pas
 nécessairement le symptôme d'une défaillance de marché *(Vérifiée - source unique ; source sans
 conflit d'intérêt identifié — think tank indépendant, ne portant pas de dispositif concurrent à
-défendre)*. **Cette objection ne concerne pas seulement le rapport Letta : elle s'applique, au
-moins en partie, au narratif plus large du « capital qui fuit l'Europe » mobilisé ailleurs dans
-cette note (Section 4.2 notamment)** — un point à intégrer explicitement à la discussion sur la
-robustesse de la prémisse en Section 5.
+défendre)*. **Cette objection porte spécifiquement sur les flux d'épargne de portefeuille agrégés
+visés par le rapport Letta ; elle ne doit pas être étendue sans précaution au phénomène distinct des
+délocalisations d'entreprises documenté en Section 4.2.** L'argument du CER repose sur une identité
+macroéconomique (l'épargne nette d'une zone en excédent commercial se retrouve nécessairement
+investie ailleurs) appliquée à des flux de portefeuille agrégés ; la Section 4.2 documente à
+l'inverse des décisions **microéconomiques** individuelles — la délocalisation du siège social ou de
+la cotation d'entreprises précises, motivée par des facteurs spécifiques (profondeur de marché, coût
+de cotation, accès à des investisseurs spécialisés en late-stage). Une zone peut être exportatrice
+nette de capital au sens de l'identité macroéconomique tout en souffrant, en parallèle et sans lien
+mécanique démontré, d'un problème réel de profondeur de ses marchés de sortie domestiques : l'un
+n'explique pas l'autre, même si les deux peuvent coexister. Cette distinction est développée plus
+loin en Section 5.3, où l'argument du CER est repris pour ce qu'il permet effectivement d'établir —
+une mise en garde méthodologique générale sur la confusion entre identités comptables macroéconomiques
+et décisions microéconomiques — sans lui faire porter la charge d'expliquer le phénomène de
+délocalisation d'entreprises en tant que tel.
 
 ### 6.6 Le « 28e régime » / « EU Inc. »
 
@@ -1564,16 +1643,23 @@ l'objet d'une analyse ex post rigoureuse par la Commission, reposant principalem
 classification interne qualitative de la BEI *(Vérifiée - recoupée, document primaire lu
 intégralement)*.
 
-**Pertinence directe pour cette note** : ce rapport constitue une pièce indépendante et récente sur
-la fiabilité des effets de levier et multiplicateurs auto-déclarés par le groupe BEI/FEI pour ses
-instruments phares — exactement le type de métrique (effet de levier « x4-5 », montants
-« mobilisés ») mise en avant dans l'évaluation Roland Berger d'ETCI 1.0 (cf. 6.2) et dans les
-communiqués ESCALAR (cf. 6.3), sans qu'aucun audit ECA équivalent n'ait encore porté sur ces
-instruments spécifiques. Il est donc raisonnable de signaler, par analogie et avec la prudence que
-cela suppose, que la méthode de calcul du multiplicateur telle qu'employée pour le prédécesseur
-direct de ces programmes a été jugée surestimée de plus d'un quart par un audit indépendant — ce qui
-invite à une lecture prudente des chiffres de levier avancés pour ETCI/ESCALAR tant qu'aucun audit
-équivalent n'a été mené sur ces derniers spécifiquement.
+**Pertinence pour cette note, avec une précision importante sur la nature de l'analogie.** La
+transposabilité que la Cour revendique explicitement (« §III, §16 ») vaut pour « tout programme
+utilisant une garantie budgétaire de l'UE, y compris InvestEU » — un mécanisme financier précis
+(garantie budgétaire), qu'InvestEU/ESCALAR (cf. 6.3) partage effectivement avec l'EFSI. **ETCI, en
+revanche, ne repose pas sur ce même mécanisme** : il s'agit de contributions en capital des États
+membres et de fonds propres du groupe BEI/FEI (cf. 6.2), une architecture différente d'une garantie
+budgétaire de l'UE au sens strict. L'extension de ce rapport à ETCI ne peut donc pas se réclamer de
+la transposabilité affirmée par la Cour elle-même — elle repose sur une analogie plus faible, fondée
+sur la similitude des acteurs (BEI/FEI) et des pratiques de reporting (effets de levier et montants
+« mobilisés » auto-déclarés), pas sur une identité de mécanisme financier. Avec cette réserve
+explicite, ce rapport reste une pièce indépendante et récente sur la fiabilité des effets de levier
+et multiplicateurs auto-déclarés par le groupe BEI/FEI pour ses instruments : la méthode de calcul du
+multiplicateur employée pour l'EFSI, mécanisme le plus proche d'InvestEU/ESCALAR, a été jugée
+surestimée de plus d'un quart par un audit indépendant — ce qui invite à une lecture prudente des
+chiffres de levier avancés pour ESCALAR en particulier, et, par une analogie plus lâche limitée aux
+pratiques de reporting institutionnel, pour ETCI également, tant qu'aucun audit équivalent n'a été
+mené sur ces derniers spécifiquement.
 
 ### 6.7 Point de vigilance terminologique
 
@@ -1605,6 +1691,18 @@ indépendants — l'un britannique et volontaire, l'autre européen et instituti
 même direction et invitent à une lecture prudente de l'ensemble des dispositifs présentés dans
 cette section, tous par ailleurs trop récents pour être jugés sur pièces avec le recul nécessaire à
 ce jour.
+
+**Un point de symétrie doit être posé explicitement pour éviter une lecture biaisée de ce qui
+précède** : l'approche publique-contraignante (dispositifs BEI/FEI encadrés par un objectif chiffré)
+et l'approche privée-volontaire (Mansion House Compact) affichent toutes deux, à ce stade, des
+résultats inférieurs à leur cible. Rien dans le corpus rassemblé pour cette note ne permet de
+conclure que l'une des deux approches serait structurellement supérieure à l'autre — l'accumulation
+de constats critiques sur les dispositifs publics dans cette section (évaluation Roland Berger,
+rapports de la Cour des comptes européenne) ne doit donc pas être lue comme un plaidoyer implicite
+pour un désengagement de la puissance publique au profit d'une approche privée qui n'a, à ce jour,
+pas davantage démontré son efficacité. Aucune alternative — publique, privée ou hybride — n'a
+démontré, dans les sources rassemblées pour cette note, une efficacité clairement supérieure aux
+dispositifs ici recensés.
 
 ---
 

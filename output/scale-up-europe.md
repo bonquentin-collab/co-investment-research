@@ -28,17 +28,28 @@ technologiques de grande taille — et si oui, de quelle nature est ce problème
 Deux avertissements méthodologiques doivent être posés avant toute lecture des sections qui
 suivent.
 
-**Premièrement, une limite propre à la recherche qui sous-tend cette note.** Le travail de
-recherche documentaire a été conduit dans un environnement où l'accès direct aux pages web et
-documents PDF primaires était bloqué par la politique réseau pour la quasi-totalité des sources
-externes pertinentes — cela a été vérifié pour la Commission européenne, la Banque européenne
-d'investissement (BEI) et le Fonds européen d'investissement (FEI), le Fonds monétaire
-international (FMI), la Banque centrale européenne (BCE), l'OCDE, et même Wikipedia. Toute
-vérification des chiffres et affirmations présentés ci-après a donc reposé sur le recoupement de
-résultats de recherche indépendants, jamais sur la lecture directe des documents primaires
-eux-mêmes. Il s'agit d'une limite de la recherche elle-même, distincte des limites propres à
-chaque source individuelle qui seront signalées au fil du texte — elle doit être gardée à
-l'esprit sur l'ensemble du document, et elle est rappelée en Section 5 et en bibliographie.
+**Premièrement, une limite propre à la recherche qui sous-tend cette note — révisée depuis la
+version précédente.** La première version de cette note avait été rédigée dans un environnement où
+l'accès direct aux pages web et documents PDF primaires était bloqué par la politique réseau pour
+la quasi-totalité des sources externes pertinentes, contraignant toute vérification à un
+recoupement de résultats de recherche indépendants plutôt qu'à une lecture directe des documents
+primaires. **Cette limite a été partiellement levée pour la présente révision** : un accès internet
+direct est désormais disponible, y compris la lecture de documents PDF (rapports de la BEI, du FMI,
+de la Cour des comptes européenne, de la BCE, évaluation ETCI, etc., cités au fil du texte comme
+lus directement). Cet accès reste toutefois **incomplet** : plusieurs sources institutionnelles de
+premier plan demeurent inaccessibles en lecture directe pour cette note, notamment le texte intégral
+du rapport Draghi (« The future of European competitiveness ») et du rapport Letta (« Much more
+than a market ») sur leurs domaines officiels respectifs (consilium.europa.eu, protégé par un
+contrôle anti-robots), ainsi que la colonne VoxEU/CEPR de Josh Lerner citée en Sections 4.4 et 5.2
+(cepr.org, protégé par Cloudflare) — dans ces cas, la vérification a continué de reposer sur des
+résumés ou citations secondaires convergents, explicitement signalés comme tels à chaque occurrence
+plutôt que présentés comme une lecture directe. **Chaque affirmation de cette note indique
+désormais explicitement, lorsque c'est pertinent, si elle repose sur une lecture directe du document
+primaire ou sur un recoupement de sources secondaires** — cette distinction, plus fine que le
+simple statut [Vérifiée - recoupée]/[Vérifiée - source unique]/[Non vérifiable] déjà en usage, est
+ajoutée au fil du texte à chaque fois qu'elle change la confiance à accorder au chiffre concerné.
+Cette limite résiduelle doit être gardée à l'esprit sur l'ensemble du document ; elle est rappelée
+en Section 5 et en bibliographie.
 
 **Deuxièmement, une limite d'architecture du document.** Cette note suit un plan qui va du
 constat vers l'analyse : cadrage des définitions (Section 1), diagnostic chiffré (Section 2),
@@ -189,69 +200,171 @@ constituer un recoupement indépendant véritable.
 ### 2.1 Une tendance robuste — le point le plus solide de cette section
 
 Le financement des entreprises technologiques européennes a connu un pic en 2021 (plus de 100
-milliards de dollars selon Atomico), suivi d'une chute en 2022-2023 puis d'un plateau depuis 2023,
-de l'ordre de 41 à 44 milliards de dollars par an sur la période 2023-2025 selon Atomico. Cette
-**forme de courbe** — pic 2021, chute, plateau — est recoupée indépendamment par deux séries de
-données à méthodologies distinctes, celle d'Atomico et celle du *European Venture Report* de
-PitchBook, ce qui en fait le résultat le plus robuste de cette section *(Vérifiée - recoupée, pour
-la forme de la tendance uniquement — pas pour les niveaux absolus, voir 2.2 ci-dessous)*.
+milliards de dollars selon Atomico), suivi d'une chute en 2022-2023. Cette **forme générale de
+courbe** — pic 2021, chute — est recoupée indépendamment par deux séries de données à méthodologies
+distinctes, celle d'Atomico et celle du *European Venture Report* de PitchBook. En revanche, la
+lecture d'un « plateau » depuis 2023 doit être nuancée par rapport à la version précédente de cette
+note : une revérification menée pour cette révision montre que la trajectoire 2023-2025 dessine
+plutôt, selon Dealroom (source consultée directement pour 2025), une courbe **en U** ($63 Md en
+2023, environ $58 Md en 2024, $63,8 Md en 2025) qu'un plateau plat — un profil différent de celui
+que suggère la seule série Atomico. **La forme exacte de la trajectoire post-2023 dépend donc de la
+source retenue, ce qui affaiblit — sans l'invalider — le statut de « résultat le plus robuste de
+cette section » que la version précédente attribuait à cette tendance** *(Vérifiée - recoupée pour
+« pic 2021 puis chute » uniquement ; la forme de la trajectoire 2023-2025 est
+[Vérifiée - source unique] et dépend du fournisseur, voir 2.2 ci-dessous)*.
 
-### 2.2 Aucun niveau absolu n'est fiable isolément
+### 2.2 Aucun niveau absolu n'est fiable isolément, et l'écart entre sources s'est élargi en 2025
 
-Pour la seule année 2023, les sources disponibles donnent des montants sensiblement différents :
-43 à 47 milliards de dollars selon Atomico (chiffre révisé à la baisse d'environ 9 % entre
-l'édition initiale du rapport et l'édition suivante — un schéma de révision observé sur plusieurs
-années, à mentionner avec confiance modérée) ; 63 milliards de dollars selon Dealroom, qui est
-pourtant le même fournisseur de données brutes qu'Atomico ; 67,6 milliards de dollars selon KPMG
-Venture Pulse ; 57,1 à 61,4 milliards d'euros selon PitchBook (incohérence interne non résolue
-entre deux citations du même rapport) ; et 12,9 milliards d'euros selon Invest Europe — mais la
-définition du « capital-risque » retenue par Invest Europe est nettement plus restrictive
-qu'ailleurs (elle exclut le growth et le buyout), ce qui rend ce dernier chiffre **non comparable**
-aux précédents : il s'agit d'un artefact de définition, pas d'une divergence de mesure sur un
-même objet.
+Pour l'année 2023, les sources disponibles donnaient déjà des montants sensiblement différents :
+43 à 47 milliards de dollars selon Atomico ; 63 milliards de dollars selon Dealroom, pourtant le
+même fournisseur de données brutes qu'Atomico ; 67,6 milliards de dollars selon KPMG Venture Pulse ;
+57,1 à 61,4 milliards d'euros selon PitchBook ; et 12,9 milliards d'euros selon Invest Europe, dont
+la définition plus restrictive du « capital-risque » (excluant growth et buyout) rend ce dernier
+chiffre **non comparable** aux précédents — un artefact de définition, pas une divergence de mesure
+sur un même objet.
+
+**Correction apportée lors de cette révision sur la chaîne de révisions Atomico.** La version
+précédente de cette note indiquait une simple « révision à la baisse d'environ 9 % » du chiffre
+2023 d'Atomico. Une revérification directe des trois éditions successives du rapport (novembre
+2023, 2024, 2025) montre une trajectoire **non monotone** : $45 Md (édition 2023, projection sur
+9 mois) → $47 Md (édition 2024, révisé **à la hausse** de 4,4 %) → $43 Md (édition 2025, révisé à
+la baisse de 8,5 % par rapport à l'édition 2024). Le même schéma de révision à la baisse d'environ
+9 % s'observe en revanche clairement pour le chiffre 2024 entre l'édition 2024 (45 Md$, projeté) et
+l'édition 2025 (41 Md$, révisé) *(Vérifiée - recoupée, trois éditions consultées directement)*.
+
+**Les niveaux 2024 et 2025, absents de la version précédente de cette note, confirment que
+l'éventail entre sources s'est élargi plutôt que resserré.** Pour 2025 : Atomico, 44 Md$ (projection
+sur 9 mois) ; Crunchbase, 58 Md$ (+9 % sur un an, méthodologie propre convertissant chaque tour au
+taux de change du jour de l'annonce) ; Dealroom, 63,8 Md$ ; PitchBook (rapport dédié), 66,2 Md€ ;
+KPMG Venture Pulse, 85,3 Md$. Le rapport entre le chiffre le plus haut et le plus bas est ainsi passé
+d'environ 1,6× en 2023 (67,6/43 Md$) à environ 1,9× en 2025 (85,3/44 Md$) — **une divergence qui
+s'est élargie, et non résorbée, malgré la maturation apparente du marché** *(chaque chiffre pris
+isolément : [Vérifiée - source unique])*.
+
+**Une nouvelle divergence non résolue, découverte lors de cette révision.** KPMG précise elle-même,
+dans la méthodologie de son rapport *Venture Pulse* (lu intégralement pour cette révision), qu'elle
+n'a pas de base de données propre et utilise PitchBook comme fournisseur unique de données de
+capital-risque. Le chiffre KPMG pour l'Europe en 2025 (85,3 Md$, texte explicite du rapport) et le
+chiffre publié directement par PitchBook pour la même année et le même périmètre (66,2 Md€, soit
+au maximum environ 78 Md$ au taux de change le plus favorable) ne concordent donc pas, alors qu'ils
+reposent en théorie sur la même base de données primaire. **Aucune explication méthodologique
+publiée n'a pu être identifiée pour cet écart d'environ 9 à 20 % entre deux publications utilisant
+la même source sous-jacente** — hypothèses non confirmées : périmètre géographique du rapport
+dédié PitchBook plus étroit que le portail global utilisé par KPMG, ou traitement différent des
+« estimations de rattrapage de deals » que la note méthodologique de KPMG mentionne explicitement
+pour les données les plus récentes *(Statut : [Contredite] — à traiter à l'identique du couple
+Lerner/Cambridge Associates en Section 5.2 et 7.4 : deux publications reposant sur une base
+commune mais aboutissant à des chiffres non conciliés)*.
 
 Une explication **partielle** a pu être identifiée pour l'écart entre Atomico et Dealroom : la
 méthodologie d'Atomico exclut explicitement la biotech, les transactions secondaires, la dette
 et le venture debt (financement par emprunt destiné aux entreprises soutenues par du
-capital-risque), les subventions et Israël de la base de données Dealroom qu'elle utilise, tandis
-que le rapport « brut » de Dealroom semble inclure au moins la biotech. C'est la piste la mieux
-corroborée pour expliquer l'écart, mais aucune décomposition chiffrée exacte de cet écart n'a pu
-être obtenue *(chaque chiffre pris isolément : [Vérifiée - source unique] ; explication de l'écart
-Atomico/Dealroom : [Vérifiée - source unique], à confiance modérée)*.
+capital-risque), les subventions et Israël de la base de données Dealroom qu'elle utilise. Cette
+révision apporte toutefois une nuance qui **affaiblit** cette explication : Atomico précise elle-même
+que sa méthodologie repose sur « des enquêtes menées auprès de start-up et d'investisseurs,
+complétées par des données de tiers comme Dealroom, Crunchbase et d'autres » — ce n'est donc pas un
+simple filtrage de la base Dealroom, mais une source hybride combinant enquête propre et agrégation
+multi-fournisseurs, ce qui rend la piste d'explication retenue jusqu'ici probablement incomplète
+*(explication de l'écart Atomico/Dealroom : [Vérifiée - source unique], confiance revue à la baisse,
+de « modérée » à « faible-modérée »)*.
 
 **Ces chiffres doivent donc être lus comme une fourchette assortie d'une attribution explicite à
-chaque source, jamais comme « le » montant du financement tech européen.**
+chaque source, jamais comme « le » montant du financement tech européen — et cette fourchette
+s'élargit plutôt qu'elle ne se resserre à mesure que davantage de fournisseurs de données publient
+sur la même période récente.**
 
 ### 2.3 L'écart cumulé Europe/États-Unis selon la BEI
 
-Le rapport de la BEI (Banque européenne d'investissement) « The scale-up gap », publié le 30
-janvier 2024, indique que les entreprises basées dans l'Union européenne ayant reçu du
-capital-risque entre 2013 et 2023 ont levé environ 50 % de capital en moins que leurs homologues
-de la Silicon Valley à dix ans d'existence, et que l'investissement en capital-risque en Europe
-serait environ six fois inférieur à celui des États-Unis. Il faut toutefois noter que ce même
-rapport donne d'autres multiples pour d'autres indicateurs précis — environ un tiers en part du
-PIB ou de la formation brute de capital fixe, et 4,4 fois pour le financement de phase avancée
-(« late-stage C+ ») spécifiquement. Ces différents chiffres ne sont probablement pas
-contradictoires entre eux, mais mesurent des choses différentes : chaque multiple cité dans cette
-note précisera explicitement à quel indicateur il renvoie ; « six fois » ne doit jamais être
-utilisé comme un chiffre générique désignant « l'écart » entre l'Europe et les États-Unis.
+**Mise à jour de vérification.** Le rapport de la BEI a pu être lu directement dans son
+intégralité pour cette révision (accès PDF direct, contrairement à la version précédente de cette
+note) : Banque européenne d'investissement, *The scale-up gap — Financial market constraints
+holding back innovative firms in the European Union*, publié le 30 janvier 2024
+(eib.org/attachments/lucalli/20240130_the_scale_up_gap_en.pdf). Les citations ci-dessous sont
+directement extraites du texte du rapport.
+
+Le rapport indique que les entreprises basées dans l'Union européenne ayant reçu du capital-risque
+entre 2013 et 2023 ont levé environ 50 % de capital en moins que leurs homologues de la Silicon
+Valley à dix ans d'existence. Sur le volume global, la formulation exacte du rapport est la
+suivante : « chaque année, l'investissement en capital-risque dans les entreprises américaines est
+six à huit fois supérieur à celui de l'Union européenne, et trois à quatre fois supérieur à celui
+de l'Union européenne et du Royaume-Uni combinés » — une nuance importante et absente de la
+version précédente de cette note : le multiple change sensiblement selon que le Royaume-Uni (hors
+UE depuis le Brexit) est inclus ou non dans le périmètre européen. Le rapport ajoute, dans une
+autre partie, un chiffre légèrement différent pour la même comparaison globale (« environ six fois
+inférieur », et « 20 % seulement de ce qu'il est aux États-Unis » pour la seule année 2023, soit un
+facteur proche de 5) — deux formulations du même rapport qui ne coïncident pas exactement, ce qui
+illustre que même une source unique et interne n'est pas toujours parfaitement cohérente en
+interne sur l'ampleur précise du multiple, au-delà du simple choix d'indicateur. Le rapport donne
+par ailleurs d'autres multiples pour d'autres indicateurs précis — environ un tiers en part du PIB
+ou de la formation brute de capital fixe, et 4,4 fois pour le financement de phase avancée
+(« late-stage C+ ») spécifiquement. Ces différents chiffres ne sont pas contradictoires entre eux
+sur le principe, mais mesurent des choses différentes : chaque multiple cité dans cette note
+précisera explicitement à quel indicateur il renvoie ; « six fois » ne doit jamais être utilisé
+comme un chiffre générique désignant « l'écart » entre l'Europe et les États-Unis
+*(Vérifiée - recoupée : citations directement extraites du document primaire)*.
+
+**Un écart croissant avec la taille de l'entreprise.** Une donnée plus fine, absente de la version
+précédente de cette note, mérite d'être mise en avant : l'écart entre l'UE et les États-Unis en
+nombre d'entreprises n'est pas uniforme selon la taille. Pour les entreprises valorisées à moins de
+500 millions de dollars, l'UE compte 50 % du nombre d'entreprises américaines équivalentes ; pour
+la tranche 50-500 millions de dollars, ce ratio tombe à 15 % ; et pour la tranche 500 millions à
+10 milliards de dollars (le cœur de cible du rapport), l'UE ne compte que 11 % du nombre
+d'entreprises américaines équivalentes. Autrement dit, l'écart Europe/États-Unis n'est pas un
+multiple constant : il s'aggrave à mesure que la taille de l'entreprise augmente — un résultat
+cohérent avec le gradient de délocalisation croissant avec la maturité documenté en Section 4.2
+*(Vérifiée - recoupée, citation directe du document primaire)*.
+
+**Une divergence méthodologique significative avec le FMI sur le ratio capital-risque/PIB.** Le
+rapport BEI avance, pour le seul segment des entreprises visées par l'étude (valorisées entre
+500 millions et 10 milliards de dollars), un investissement en capital-risque représentant
+0,03 % du PIB de l'UE contre 0,19 % aux États-Unis — soit un ordre de grandeur dix fois plus
+faible que le chiffre de 0,3 % du PIB cité par le FMI en 2.4 pour l'ensemble du marché du
+capital-risque européen, tous segments confondus. Ces deux chiffres ne se contredisent pas
+nécessairement : le chiffre BEI de 0,03 % porte spécifiquement sur le segment scale-up avancé
+étudié par le rapport, tandis que le chiffre FMI de 0,3 % couvre l'ensemble du marché du
+capital-risque, du premier tour de table jusqu'au late-stage. Mais aucune source consultée
+n'explicite ce rapprochement, et la coïncidence d'un facteur dix entre les deux pourcentages n'a
+pas pu être vérifiée comme non fortuite. **Ce chiffre de 0,03 %/0,19 % du PIB ne doit donc jamais
+être cité comme équivalent ou interchangeable avec le chiffre FMI de 0,3 % du PIB — les deux
+mesurent des périmètres différents, et cette note ne peut trancher si l'écart d'un facteur dix
+entre les deux s'explique uniquement par cette différence de périmètre** *(Vérifiée - source
+unique sur chaque chiffre pris isolément ; la comparaison entre les deux est [Non vérifiable])*.
 
 Un conflit d'intérêt doit être signalé ici : la BEI est précisément l'institution qui déploie
 ensuite l'European Tech Champions Initiative (cf. Section 6) pour combler ce même écart qu'elle
-documente — configuration de juge et partie *(Vérifiée - source unique)*.
+documente — configuration de juge et partie. Un second conflit d'intérêt, plus spécifique et
+absent de la version précédente de cette note, doit être ajouté : le rapport indique lui-même que
+« le FEI soutient 40 à 50 % des start-up soutenues par du capital-risque en Europe dans une année
+typique » — le FEI n'est donc pas seulement un observateur du marché qu'il documente, mais un
+acteur central de ce marché lui-même, ce qui renforce la configuration de juge et partie déjà
+signalée *(Vérifiée - recoupée, citation directe du document primaire)*.
+
+**Une limite méthodologique reconnue par le rapport lui-même, et répétée de façon quasi
+systématique.** La mention « les données n'ont pas été revues par les analystes de PitchBook »
+(*the data have not been reviewed by PitchBook analysts*) accompagne quasiment chaque figure
+chiffrée du rapport (relevée plus d'une dizaine de fois dans le document) — il ne s'agit donc pas
+d'une réserve isolée en note de bas de page, comme la version précédente de cette note aurait pu
+le laisser penser, mais d'un avertissement méthodologique systématique que les auteurs eux-mêmes
+attachent à la quasi-totalité de leurs propres résultats *(Vérifiée - recoupée, citation directe
+du document primaire)*.
 
 ### 2.4 Le chiffre du Fonds monétaire international
 
 Un document de travail du FMI (Arnold, Claveres et Frie, « Stepping Up Venture Capital to Finance
-Innovation in Europe », *Working Paper* 2024/146, juillet 2024) indique que les investissements en
-capital-risque dans l'Union européenne ont représenté en moyenne 0,3 % du PIB par an sur la
-dernière décennie, soit moins d'un tiers de la moyenne américaine ; le même document indique que
-deux tiers des sorties par introduction en bourse (IPO — *initial public offering*, la première
-cotation d'une entreprise sur un marché boursier) de start-up de l'UE en 2023 ont eu lieu hors de
-l'Union européenne *(ce deuxième chiffre sera repris en Section 4, sur les marchés de sortie)*.
-Il convient de rappeler que les documents de travail du FMI reflètent les vues de leurs auteurs et
-ne constituent pas une position officielle de l'institution *(Vérifiée - source unique, pour les
-deux chiffres)*.
+Innovation in Europe », *Working Paper* 2024/146, juillet 2024 — **lu intégralement pour cette
+révision**, accès PDF direct) indique que les investissements en capital-risque dans l'Union
+européenne ont représenté en moyenne 0,3 % du PIB par an sur la dernière décennie, soit moins d'un
+tiers de la moyenne américaine, les fonds de capital-risque américains ayant levé environ 800
+milliards de dollars de plus que leurs homologues européens sur la période — un chiffre absent de
+la version précédente de cette note et directement comparable à l'écart de taille d'univers de
+fonds cité en Section 4.1bis (environ 150 Md€ dans l'UE contre environ 930 Md€ aux États-Unis selon
+la BCE) ; le même document indique que deux tiers des sorties par introduction en bourse (IPO —
+*initial public offering*, la première cotation d'une entreprise sur un marché boursier) de
+start-up de l'UE en 2023 ont eu lieu hors de l'Union européenne *(ce deuxième chiffre sera repris
+en Section 4, sur les marchés de sortie)*. Il convient de rappeler que les documents de travail du
+FMI reflètent les vues de leurs auteurs et ne constituent pas une position officielle de
+l'institution *(Vérifiée - recoupée pour le chiffre de 0,3 % du PIB et l'écart de collecte de
+fonds, cf. 4.1bis ; Vérifiée - source unique pour le chiffre des sorties IPO)*.
 
 ### 2.5 Le chiffre du rapport Draghi sur les fonds de capital-risque
 
@@ -296,15 +409,74 @@ entre ces deux totaux n'a en revanche **pas pu être expliqué** *(Non vérifiab
 sera systématiquement accompagné de sa date de référence et de sa définition (licornes actives ou
 cumul historique), car aucun de ces chiffres n'est comparable à un autre sans cette précision.
 
-### 2.6bis Une comparaison avec l'Asie qui n'a pas pu être documentée
+### 2.6bis La comparaison avec l'Asie, documentée pour la première fois dans cette révision
 
-Le plan de cette note prévoyait, si les données le permettaient, une comparaison du financement
-growth-stage entre l'Europe et l'Asie (au-delà du seul repère américain). La recherche conduite
-pour cette note n'a pas permis de réunir des données suffisamment étayées et recoupées sur ce
-point : c'est une lacune de la recherche, signalée explicitement ici conformément à la règle
-retenue pour ce document, plutôt que comblée par une estimation non sourcée. Cette absence ne doit
-pas être lue comme une indication que l'écart avec l'Asie serait négligeable — seulement que cette
-note ne peut se prononcer sur son ampleur.
+La version précédente de cette note signalait une lacune de recherche sur ce point, faute d'accès
+direct aux sources primaires. L'accès direct désormais disponible permet de la combler
+partiellement, avec les réserves de précision indiquées à chaque chiffre.
+
+**Un chiffre institutionnel européen, directement pertinent.** Le rapport BEI déjà cité en 2.3
+donne une donnée directement utilisable : sur les dix dernières années, l'Union européenne n'a
+représenté que 5 % du capital total levé par des fonds de capital-risque dans le monde, contre
+52 % pour les États-Unis, **40 % pour la Chine**, et 3 % pour le Royaume-Uni seul. Il s'agit d'une
+mesure de la part de capital **levé** par des fonds domiciliés dans chaque zone (fundraising),
+et non d'une mesure du capital **investi** dans les entreprises de chaque zone (les deux ne
+coïncident pas nécessairement, comme le montre le même rapport par ailleurs à propos des flux
+transfrontaliers entrant en Europe) : ce chiffre ne doit donc pas être confondu avec un « écart
+d'investissement growth-stage » au sens strict, mais il documente un écart de poids structurel dans
+l'industrie mondiale du capital-risque au moins comparable à celui observé face aux États-Unis
+*(Vérifiée - recoupée, citation directe du document primaire BEI)*.
+
+**Volumes d'investissement 2024-2025.** Selon KPMG *Venture Pulse* (rapport consulté intégralement
+pour cette révision), la Chine a connu en 2025 son plus bas niveau d'investissement en
+capital-risque depuis une décennie, l'Inde est restée globalement stable, et le Japon a atteint un
+record annuel de plus de 5,8 milliards de dollars (sa deuxième meilleure année après 2021) — un
+paysage asiatique lui-même hétérogène, à l'image de l'hétérogénéité intra-européenne documentée en
+Section 3 *(Vérifiée - source unique pour le constat qualitatif ; les montants précis par pays,
+recalculés à partir des graphiques trimestriels du rapport faute de total annuel énoncé en toutes
+lettres pour ces pays, comportent une marge d'erreur estimée à environ 10 % et ne doivent pas être
+cités avec une fausse précision)*. Selon Crunchbase (donnée méthodologique propre, distincte de
+KPMG/PitchBook), le total du financement en Asie (Chine, Inde, Israël, Japon, Singapour) s'est élevé
+à 67,5 milliards de dollars en 2025 (-6 % sur un an), dont 30,8 milliards de dollars en financement
+de phase avancée (« Series C » et au-delà) *(Vérifiée - source unique)*.
+
+**Un résultat contre-intuitif, à traiter avec une prudence marquée plutôt qu'à écarter.** En
+rapprochant ce chiffre Crunchbase de phase avancée pour l'Asie (30,8 Md$) d'une estimation du même
+agrégat pour l'Europe reconstituée à partir des données trimestrielles Crunchbase disponibles
+(de l'ordre de 27 à 38 milliards de dollars selon le trimestre manquant), l'écart Europe/Asie en
+financement de phase avancée apparaîtrait **du même ordre de grandeur**, plutôt que massif — à
+l'inverse de l'écart Europe/États-Unis solidement documenté par ailleurs dans cette note. **Ce
+résultat repose sur un calcul dérivé, effectué à partir de données trimestrielles incomplètes d'une
+seule et même source, et non sur un chiffre annuel publié directement comparant les deux zones : il
+doit être signalé comme une observation ponctuelle et fragile, non comme une mesure fiable de
+l'écart Europe/Asie** *(Non vérifiable comme fait établi — calcul dérivé, non un chiffre publié)*.
+
+**Licornes.** Le Hurun Global Unicorn Index dénombre, à sa dernière édition disponible (mise à jour
+au 25 juin 2026), 381 licornes chinoises et 61 licornes indiennes sur un total mondial de 1 603
+(contre 343 licornes chinoises sur un total de 1 523 à l'édition précédente, datée du 1er janvier
+2025) *(Vérifiée - recoupée entre les deux éditions consultées directement pour leur cohérence
+interne)*. Sur les nouvelles licornes créées sur douze mois, Hurun recense 156 aux États-Unis et 80
+en Chine à la dernière édition (36 à l'édition précédente), contre 28 nouvelles licornes en Europe
+sur l'année 2025 selon Atomico *(State of European Tech 2025)* — **ce dernier rapprochement ne doit
+pas être lu comme un ratio strict** : Atomico compte par année calendaire selon sa propre
+définition, tandis que Hurun compte sur une fenêtre glissante de douze mois selon la sienne, le même
+écart méthodologique déjà signalé pour les comptages de licornes en 2.6 *(Vérifiée - source unique
+pour chaque chiffre pris isolément ; la comparaison entre les deux est fournie à titre indicatif,
+non comme une mesure strictement comparable)*.
+
+**Un contraste structurel, non chiffré en euros mais illustratif pour la Section 4.** Selon
+Crunchbase News, la Chine a annoncé un fonds public national d'orientation du capital-risque
+(« national venture capital guidance fund ») doté de 138 milliards de dollars — une échelle et une
+centralisation sans équivalent européen, à mettre en regard de la fragmentation des dispositifs
+publics nationaux documentée en Section 3.1 et de la proposition de « 28e régime » traitée en
+Section 6 *(Vérifiée - source unique)*.
+
+**Ce qui reste non documenté.** Aucun équivalent au rapport BEI « The scale-up gap » — c'est-à-dire
+une étude institutionnelle structurée autour d'un facteur multiplicatif précis et d'une
+méthodologie homogène — n'a pu être localisé pour une comparaison Europe/Asie spécifiquement
+centrée sur le segment growth-stage/scale-up : la BEI elle-même ne compare qu'à la Silicon Valley et
+aux États-Unis. Cette lacune structurelle de la littérature disponible, distincte d'une lacune de
+recherche pour cette note, doit être maintenue explicitement.
 
 ### 2.7 Conclusion de section
 
@@ -338,11 +510,23 @@ comparable.
   Bpifrance (mai 2025) déclare un effet de levier compris entre x6 et x9 ; cette étude doit être
   signalée comme **non indépendante** — Bpifrance y évalue sa propre action — et non comme une
   évaluation tierce.
-- **Allemagne** : 7,4 milliards d'euros levés en 2024 (+17 %). Le *Deutschlandfonds* (décembre
-  2025, environ 30 milliards d'euros) n'est **pas dédié spécifiquement à la technologie** — il
-  couvre également l'industrie, les PME et l'énergie — et ne doit pas être présenté comme un
-  dispositif de croissance dédié à la tech. S'y ajoute le *Wachstumsfonds II* (avril 2026, cible
-  d'environ 1 milliard d'euros).
+- **Allemagne** — **correction apportée lors de cette révision** : la version précédente de cette
+  note combinait par erreur deux séries de données incompatibles (« 7,4 Md€, +17 % ») en un seul
+  chiffre hybride. Il existe en réalité deux sources distinctes pour 2024, avec des périmètres de
+  collecte différents : EY *Startup Barometer Germany* (14 janvier 2025) donne environ 7,0 Md€
+  levés (+17 % vs 2023, 755 tours) ; KfW Research, *Venture Capital-Dashboard* (T4 2024, institution
+  publique fédérale, méthodologie différente couvrant près du double de tours) donne 7,4 Md€
+  (+4 % vs 2023, 1 407 tours contre 1 136 en 2023). Les deux séries sont désormais citées
+  séparément plutôt que fusionnées *(Vérifiée - recoupée pour chaque série prise séparément ;
+  l'écart entre les deux méthodologies n'est pas résolu)*. Le *Deutschlandfonds* (lancé
+  officiellement le 18 décembre 2025, environ 30 milliards d'euros visant à catalyser environ 130
+  milliards d'euros d'investissement privé) n'est **pas dédié spécifiquement à la technologie** —
+  il couvre également l'industrie (Mittelstand), les infrastructures énergétiques, les matières
+  premières et la défense ; un seul volet, le programme « Scale-up Direct » (actif depuis décembre
+  2025), cible spécifiquement les jeunes entreprises technologiques. S'y ajoute le
+  *Wachstumsfonds II* (démarrage du fundraising le 1er avril 2026, cible d'environ 1 milliard
+  d'euros, ancré par 200 M€ de KfW Capital et 120 M€ de l'État fédéral) — deuxième génération du
+  *Wachstumsfonds Deutschland* initial (1 Md€, quasi intégralement investi en trois ans).
 - **Suède** (à ne pas généraliser au reste des pays nordiques) : 2,4 milliards d'euros investis
   en 2024 (-50 % par rapport à 2023, puis stabilisation fin 2024-2025). L'écosystème suédois est
   très internationalisé — des fonds comme EQT Ventures ou Creandum lèvent et déploient des
@@ -354,9 +538,23 @@ comparable.
   identifié par les rapports de marché eux-mêmes comme « le point critique » (*the critical gap*)
   de l'écosystème polonais. PFR Ventures est l'opérateur public central de ce marché, via le
   programme européen FENG.
-- **Espagne** (Europe du Sud) : 3,1 milliards d'euros levés en 2025, en rebond après deux années
-  de creux, pour un écosystème valorisé à 125 milliards d'euros. Aucun dispositif public de
-  financement de croissance dédié n'a été identifié.
+- **Espagne** (Europe du Sud) — **correction d'attribution apportée lors de cette révision** : les
+  chiffres de 3,1 milliards d'euros levés en 2025 et d'un écosystème valorisé à 125 milliards
+  d'euros ne proviennent **pas** de SpainCap (l'association professionnelle sectorielle espagnole,
+  la source la plus proche d'une statistique « officielle », comparable à France Invest/EY en
+  France), contrairement à ce qu'une lecture rapide pourrait laisser penser. Ils proviennent en
+  réalité du *Spain Tech Ecosystem Report 2025*, produit par Dealroom (prestataire de données
+  privé) en association avec plusieurs acteurs privés et publics (dont Enisa, société publique
+  rattachée au ministère espagnol de l'Industrie) *(Vérifiée - source unique quant à la paternité
+  exacte du rapport — accès direct au document bloqué, confirmé uniquement par recoupement de
+  citations secondaires convergentes)*. SpainCap publie de son côté, pour son rapport annuel 2025,
+  un chiffre différent et sur un périmètre plus restreint : 1 904 millions d'euros de capital-risque
+  strict investis en 2025 (+73% vs 2024, meilleur résultat historique du segment), sur un total de
+  7 015,4 millions d'euros tous types de capital-investissement confondus *(Vérifiée - source
+  unique)*. **Ces deux chiffres (3,1 Md€ Dealroom et 1,9 Md€ SpainCap) ne mesurent pas la même
+  chose et ne doivent jamais être présentés comme interchangeables**, de la même façon que les
+  chiffres de financement tech européen de la Section 2.2 ne le sont pas entre fournisseurs. Aucun
+  dispositif public de financement de croissance dédié n'a été identifié.
 
 **Il ne faut jamais présenter la Pologne ou l'Espagne comme représentatives d'un bloc homogène
 « Europe du Sud/Est »** : leurs profils sont très différents — un déficit de financement
@@ -416,13 +614,29 @@ répondre avec certitude**. Ce point est signalé ici comme une limite explicite
   investisseurs, pas spécifiquement aux salariés, et son plafond ne doit pas être comparé
   directement aux exonérations européennes par salarié.
 
-**Nuance importante sur la mobilité intra-UE.** Le règlement (CE) n° 883/2004 coordonne la
-**sécurité sociale** entre États membres, mais pas la **fiscalité**. Il est donc plausible qu'un
-salarié qui déménagerait avant la cession de ses titres puisse perdre le bénéfice de son régime
-fiscal national d'origine — mais il s'agit ici d'une hypothèse logique qui n'a pas été confirmée
-par une source dédiée traitant spécifiquement ce cas de figure, et elle doit être présentée
-explicitement comme telle plutôt que comme un fait établi *(Non vérifiable — hypothèse logique
-non confirmée)*.
+**Nuance importante sur la mobilité intra-UE — mécanisme désormais mieux corroboré, ampleur
+toujours non quantifiée.** Le règlement (CE) n° 883/2004 coordonne la **sécurité sociale** entre
+États membres, mais pas la **fiscalité**. La version précédente de cette note présentait comme une
+« hypothèse logique non confirmée » l'idée qu'un salarié déménageant avant la cession de ses titres
+puisse perdre le bénéfice de son régime fiscal national d'origine. Une recherche menée pour cette
+révision permet de renforcer sensiblement ce constat sur le plan du **mécanisme**, tout en
+maintenant la réserve sur son **ampleur** : l'Organisation internationale pour les migrations
+(OIM), dans un *policy brief* consacré au travail transfrontalier et à la mobilité intra-UE (mai
+2024), confirme explicitement que l'absence de coordination des législations fiscales — distincte
+de la coordination de la sécurité sociale par le règlement 883/2004 — est considérée comme un frein
+déterminant à la mobilité numérique intra-UE. Ce constat général est corroboré, spécifiquement pour
+les stock-options, par des sources juridiques et fiscales convergentes (EY France, septembre 2025,
+sur les BSPCE ; littérature de l'OCDE et de l'IBFD sur l'absence de convention fiscale bilatérale
+traitant spécifiquement des stock-options) : le risque de double imposition ou de décalage de
+trésorerie pour un salarié mobile est un mécanisme juridique réel et documenté, non plus une simple
+hypothèse déductive *(Vérifiée - recoupée pour le mécanisme lui-même — source institutionnelle
+OIM sans conflit d'intérêt identifié, corroborée par une littérature juridique convergente)*.
+**Ce qui reste non documenté, et doit être signalé comme tel plutôt que déduit du mécanisme
+confirmé** : aucune source identifiée ne quantifie le nombre de salariés effectivement concernés,
+la valeur agrégée d'equity affectée par ce frottement fiscal, ni si ce facteur dissuade
+mesurablement les décisions de mobilité par rapport à un risque simplement perçu comme théorique
+*(Non vérifiable pour l'ampleur et l'effet quantifié — distinct du statut du mécanisme lui-même,
+qui passe de [Non vérifiable] à [Vérifiée - recoupée])*.
 
 ### 3.3 Conclusion de section
 
@@ -534,6 +748,64 @@ la levée des freins réglementaires suffit à elle seule à débloquer le capit
 les actifs non cotés. Elle suggère que non — lever les freins réglementaires seuls ne suffit
 apparemment pas, à ce stade, à produire le résultat escompté.
 
+**4.1bis Des données primaires de la Banque centrale européenne, absentes de la version précédente
+de cette note.** Un encadré de la BCE consacré au paysage des investisseurs en capital-risque
+(*« Exploring the investor landscape for venture capital »*, dans *Financial Integration and
+Structure in the Euro Area 2026*, mai 2026) apporte plusieurs données primaires directement
+pertinentes pour cette section, obtenues par lecture directe pour cette révision :
+
+- **La composition des investisseurs (LPs) diffère structurellement entre l'UE et les États-Unis** :
+  les entités publiques/gouvernementales représentent environ 33 % des investisseurs dans les fonds
+  de capital-risque de l'UE, contre seulement 4 % aux États-Unis, où les fonds de pension et
+  fondations dominent. Cette donnée nuance directement le diagnostic dominant : le déficit
+  d'investisseurs institutionnels privés en Europe s'accompagne d'une dépendance structurelle au
+  capital public déjà plus élevée qu'aux États-Unis, plutôt que d'un simple vide comblé par rien.
+- **Un chiffre d'allocation des fonds de pension enfin bien identifié.** La BCE avance une
+  allocation des fonds de pension au capital-risque de 0,03 % des actifs sous gestion aux
+  États-Unis contre 0,01 % en Europe — un écart réel mais **nettement plus resserré** (facteur 3
+  environ) que les fourchettes qualitatives déjà citées en 4.1 ci-dessus (« de l'ordre de dix à cent
+  fois moins », selon Speedinvest/FMI). Cette donnée BCE, plus récente et plus autoritative que les
+  chiffres non confirmés déjà écartés en 4.1 (le couple « BCE : 0,02 % contre 2 % », classé
+  [Non vérifiable] en bibliographie), pourrait en être une version corrigée ou une confusion
+  d'origine — un rapprochement plausible mais qui n'a pas pu être confirmé comme tel, et qui ne doit
+  donc pas être présenté comme la correction officielle de ce chiffre antérieur, seulement comme une
+  observation *(Vérifiée - source unique pour le chiffre 0,03 %/0,01 % lui-même)*. **Cette donnée
+  nuance sensiblement l'ampleur du problème institutionnel documenté ci-dessus** : si l'écart réel
+  est plus proche d'un facteur 3 que d'un facteur 10 à 100, le narratif d'un déficit d'allocation
+  massif doit être relativisé, sans être annulé.
+- **IORP II en pratique** : selon la même source, les fonds de pension européens (structures IORP)
+  allouent environ 40 % de leurs actifs à des fonds d'investissement, mais seulement 4 % de ce
+  sous-ensemble à des fonds alternatifs — catégorie qui inclut le capital-risque parmi d'autres
+  classes d'actifs non cotés, sans ventilation spécifique disponible pour le seul capital-risque
+  *(Vérifiée - source unique)*.
+- **Taille comparée de l'univers des fonds** : l'encours cumulé des fonds de capital-risque
+  domiciliés dans l'UE atteint environ 150 milliards d'euros, contre environ 930 milliards d'euros
+  aux États-Unis — un rapport d'environ 1 à 6, cohérent avec le multiple déjà cité en Section 2.3
+  pour les flux annuels *(Vérifiée - source unique)*. Ce chiffre est repris et discuté plus en
+  détail en Section 4.4.5, à propos de la loi de puissance des rendements du capital-risque.
+- **Adoption inégale du régime EuVECA.** Le règlement européen sur les fonds de capital-risque
+  (EuVECA — *European Venture Capital Fund Regulation*, un régime de passeport européen facultatif
+  pour les fonds de capital-risque, mentionné dans l'annexe législative du document de travail du
+  FMI cité en 2.4) n'est utilisé que par 29 % des fonds de capital-risque européens identifiés par
+  la BCE, contre 69 % opérant sous le régime générique AIFMD (*Alternative Investment Fund Managers
+  Directive*) et 2 % sous le régime EuSEF (fonds d'entrepreneuriat social). L'adoption d'EuVECA est
+  en outre très inégale selon les pays — nettement plus élevée en Allemagne, aux Pays-Bas, en
+  Autriche, en Finlande et en Suède, minimale en Espagne et en France *(Vérifiée - source unique)*.
+  Ce constat illustre, à l'échelle d'un instrument censé harmoniser le marché, la même fragmentation
+  déjà documentée pour la réglementation et la fiscalité en Sections 3 et 4.3 : un régime européen
+  commun existe, mais son adoption reste très hétérogène en pratique.
+- **Des flux de capitaux qui s'échappent du marché européen plus qu'ils n'y entrent.** Plus de 50 %
+  des investissements des fonds de capital-risque de l'UE sont réalisés hors de l'Union européenne,
+  contre seulement 20 % pour les investissements des fonds américains hors des États-Unis
+  *(Vérifiée - source unique)*. Ce chiffre BCE se lit en miroir du chiffre BEI déjà cité en 2.6bis
+  (l'UE attire 8,1 % du capital-risque mondial investi tout en ne représentant que 5 % du capital
+  mondial levé, donc un solde net positif de flux entrants) : les deux chiffres ne sont pas
+  contradictoires — un fonds européen peut investir majoritairement hors de l'UE tout en laissant le
+  marché européen globalement récipiendaire net, si les flux entrants d'autres régions (États-Unis,
+  Chine) compensent largement les flux sortants des fonds européens eux-mêmes. Ensemble, ces deux
+  chiffres suggèrent que le capital-risque domicilié en Europe est lui-même structurellement
+  internationalisé, et pas seulement insuffisant en volume.
+
 ### 4.2 Marchés de sortie (exits) et délocalisation
 
 **Niveau de preuve.** Établi pour l'existence d'un différentiel d'introductions en bourse
@@ -629,6 +901,306 @@ du marché unique comme un frein structurel *(Vérifiée - recoupée sur le prin
 institutionnelle)*. Le détail des réponses politiques proposées pour y remédier — notamment la
 proposition de « 28e régime » — est traité en Section 6.
 
+### 4.4 Mécanique des fonds de capital-risque : ce que les métriques de performance disent, et ne disent pas
+
+**Pourquoi cette section existe.** Les Sections 2, 3 et 5 de cette note citent à plusieurs reprises
+des chiffres de « rendement » du capital-risque européen comparé à l'américain, notamment une
+contradiction frontale non résolue en Section 5.2 entre deux jeux de données. Cette contradiction —
+et plus généralement une bonne partie du débat sur l'ampleur du problème des scale-up — ne peut pas
+être comprise sans distinguer précisément les métriques utilisées pour mesurer la performance d'un
+fonds de capital-risque. Cette section pose ce vocabulaire technique une fois pour toutes ; les
+sections qui l'utilisent (5.2 notamment) y renvoient plutôt que de le répéter.
+
+**4.4.1 Le vocabulaire de la performance : IRR, DPI, RVPI, TVPI/MOIC, PME**
+
+- **IRR (*internal rate of return*, taux de rendement interne, TRI)** : le taux d'actualisation qui
+  annule la valeur actuelle nette de l'ensemble des flux de trésorerie d'un investissement (appels
+  de capital en négatif, distributions et valeur résiduelle en positif). C'est un rendement **pondéré
+  par le temps et par les montants** — une distribution précoce augmente fortement l'IRR même si le
+  multiple final est inchangé, ce qui le rend sensible au calendrier des flux, pas seulement à leur
+  montant total. C'est la métrique la plus citée dans les comparaisons Europe/États-Unis, y compris
+  dans cette note (Section 5.2), mais c'est aussi la plus facilement déformée par des pratiques de
+  gestion du calendrier des flux (lignes de crédit de souscription — *subscription lines* — qui
+  retardent les appels de capital effectifs des investisseurs pour améliorer artificiellement l'IRR
+  affiché, sans changer le multiple réel restitué).
+- **DPI (*distributions to paid-in capital*)** : le montant effectivement **distribué** aux
+  investisseurs (LPs, *limited partners* — les souscripteurs du fonds, par opposition au GP,
+  *general partner*, qui le gère) rapporté au capital appelé. C'est un multiple de trésorerie
+  **réalisée** — « l'argent réellement rendu », sans aucune composante d'estimation.
+  Un DPI de 1,0x signifie que le fonds a rendu l'intégralité du capital appelé ; en-deçà, les
+  investisseurs ne sont pas encore rentrés dans leurs frais en trésorerie réelle, quelle que soit la
+  valorisation affichée du portefeuille restant.
+- **RVPI (*residual value to paid-in capital*)** : la valeur **non réalisée** du portefeuille
+  restant (participations non cédées), rapportée au capital appelé — une estimation, pas un
+  encaissement. Elle repose sur des méthodes de valorisation (généralement le dernier tour de table,
+  ou un modèle interne) qui peuvent s'écarter significativement du prix de sortie effectif.
+- **TVPI (*total value to paid-in capital*) et MOIC (*multiple on invested capital*)** :
+  TVPI = DPI + RVPI, c'est-à-dire le multiple total (réalisé + non réalisé) rapporté au capital
+  appelé. MOIC désigne généralement la même chose au niveau d'un fonds, ou un multiple brut au
+  niveau d'un investissement individuel selon le contexte ; les deux termes sont souvent utilisés de
+  façon interchangeable dans la pratique de marché, ce qui est une source de confusion à signaler.
+  **Point pédagogique central pour cette note** : un TVPI élevé peut masquer un DPI très faible si le
+  fonds est encore jeune (portefeuille non réalisé, cf. J-curve ci-dessous) — deux fonds affichant le
+  même TVPI peuvent être dans des situations radicalement différentes selon la part de ce TVPI qui
+  est déjà réalisée (DPI) plutôt qu'estimée (RVPI).
+- **PME (*public market equivalent*)**, notamment la méthode de **Kaplan et Schoar** (2005) et sa
+  variante la **mPME (*modified PME*)** développée par Cambridge Associates : au lieu de comparer un
+  IRR de capital-risque à un IRR d'indice actions de façon brute, ces méthodes répliquent les mêmes
+  flux d'appels et de distributions **comme s'ils avaient été investis dans un indice coté** (par
+  exemple le MSCI Europe ou le S&P 500), pour isoler la performance propre du gérant de celle de
+  l'évolution générale des marchés cotés sur la même période. Invest Europe utilise explicitement la
+  mPME de Cambridge Associates dans ses publications de performance *(Vérifiée - source unique,
+  cf. 7.2 pour la source)*. Un rendement de capital-risque de 15 % peut être excellent si le marché
+  coté de référence a fait 5 % sur la même période, ou décevant s'il a fait 20 % — un chiffre d'IRR
+  brut, sans comparaison PME, ne permet pas de trancher.
+- **Brut vs net** : le rendement **brut** (*gross*) est celui du portefeuille avant frais de gestion
+  et carried interest (cf. 4.4.6) ; le rendement **net** est celui effectivement perçu par les LPs,
+  après déduction de ces frais. Un écart brut/net typique se situe entre 3 et 6 points d'IRR selon la
+  taille et l'ancienneté du fonds — un chiffre cité sans préciser s'il est brut ou net n'est pas
+  exploitable pour une comparaison.
+
+**4.4.2 L'effet vintage year et la courbe en J**
+
+Un **vintage year** (millésime) est l'année de premier appel de capital d'un fonds. Comparer la
+performance de fonds de millésimes différents sans les distinguer revient à comparer des cohortes
+qui n'ont pas eu le même temps pour mûrir, ni traversé le même contexte de marché à la sortie — un
+biais analogue à celui déjà signalé pour les comptages de licornes en Section 2.6 (jamais de chiffre
+sans date de référence). La **courbe en J** (*J-curve*) désigne le profil typique de rendement d'un
+fonds de capital-risque dans le temps : IRR négatif dans les premières années (frais de gestion
+prélevés, capital appelé mais peu ou pas de distributions, valorisations conservatrices des jeunes
+participations), puis remontée à mesure que les sorties se matérialisent — généralement sur un
+horizon de 8 à 12 ans.
+
+L'exemple chiffré suivant, tiré de la même publication Cambridge Associates/Invest Europe déjà
+citée en Section 5.2, illustre concrètement l'ampleur de cet effet sur des fonds européens : les
+fonds actifs de millésime 2011 (mûrs, sortis de la courbe en J) affichent un TVPI de 7x et un IRR de
+37 % ; ceux de millésime 2016, un TVPI de 3,7x et un IRR de 33 % ; ceux de millésime 2021-2022
+(encore en début de courbe en J au moment de la mesure), un TVPI de 1x et un IRR de 1 %
+*(Vérifiée - source unique ; l'écart entre ces trois cohortes n'illustre pas une dégradation de la
+qualité des fonds européens dans le temps, mais l'effet mécanique de la courbe en J — un point que
+la source elle-même précise explicitement : « bien qu'il soit encore tôt pour ces fonds »)*.
+
+**4.4.3 Retour sur la contradiction de la Section 5.2 : un désaccord de méthode plus qu'un désaccord de fait**
+
+Muni de ce vocabulaire, il est possible de mieux qualifier — sans la trancher entièrement — la
+contradiction entre Josh Lerner (CEPR/VoxEU, 20 février 2026, données du fournisseur d'indices
+State Street) et Cambridge Associates/Invest Europe déjà signalée en Section 5.2. Plusieurs
+différences méthodologiques identifiables permettent d'expliquer une partie de l'écart :
+
+- **Fenêtre temporelle et agrégation.** Le chiffre Lerner/State Street (8,6 % contre 14,6 %) est
+  explicitement décrit, y compris par les relais qui le reprennent, comme un **rendement annuel
+  agrégé de long terme regroupant de nombreux millésimes, y compris des cohortes anciennes et moins
+  performantes** — vraisemblablement une agrégation depuis l'origine des séries disponibles (*since
+  inception*), plutôt qu'une performance mesurée sur une fenêtre glissante récente. Le chiffre
+  Cambridge Associates (20,77 % contre 18,18 % à 10 ans ; 16,57 % contre 16,09 % à 15 ans) est au
+  contraire construit par **fenêtre glissante explicite** (10 ans, 15 ans) — ce n'est donc pas
+  nécessairement la même population de fonds qui est comparée. Un signal cohérent avec cette lecture
+  : sur un troisième horizon cité par la même publication Cambridge Associates, à **20 ans**, le
+  classement s'inverse en faveur des États-Unis (13,03 % contre 12,87 % pour l'Europe) — ce qui
+  montre que le sens même de la comparaison Europe/États-Unis dépend de la fenêtre temporelle
+  retenue, et pas seulement de la source *(Vérifiée - recoupée pour les trois horizons Cambridge
+  Associates ; le caractère « depuis l'origine, toutes cohortes confondues » du chiffre Lerner/State
+  Street n'a pas pu être confirmé directement — la page CEPR/VoxEU d'origine n'a pas pu être
+  consultée directement, celle-ci comme le rapport Letta étant protégées par un système
+  anti-robots qui a bloqué toutes les tentatives d'accès direct pour cette note, y compris via une
+  copie archivée — statut : [Vérifiée - source unique], reconstituée par recoupement de deux relais
+  secondaires indépendants du même article, Calcalist/CTech et un résumé de recherche indépendant)*.
+- **Échantillon et risque d'échantillonnage.** La publication Cambridge Associates précise elle-même
+  la taille de son échantillon : 223 fonds de capital-risque européens levés entre 1986 et 2023,
+  pour 42,3 milliards d'euros de capitalisation cumulée (161 encore actifs, 62 liquidés), contre
+  2 500 fonds nord-américains pour 561,6 milliards d'euros — un échantillon environ onze fois plus
+  petit en nombre de fonds, et treize fois plus petit en capital, pour l'Europe. Un échantillon plus
+  restreint est mécaniquement plus sensible au poids de quelques fonds individuels exceptionnels ou
+  très décevants (cf. la loi de puissance décrite en 4.4.5) — ce qui rend une moyenne ou une médiane
+  calculée sur l'échantillon européen structurellement plus volatile d'une publication à l'autre que
+  son équivalent américain, indépendamment de toute différence réelle de qualité de gestion
+  *(Vérifiée - source unique pour les chiffres d'échantillon eux-mêmes)*.
+- **Risque de biais de déclaration (self-reporting bias).** Les bases de données de type Cambridge
+  Associates reposent sur la déclaration volontaire des gérants de fonds (GP) à des fins de
+  *benchmarking* commercial, ce qui expose structurellement ce type de base à un biais de sélection :
+  les gérants les plus performants ont un intérêt commercial à se faire connaître via ces classements
+  (à des fins de levée de fonds futurs), tandis que les moins performants ont un intérêt inverse à ne
+  pas y figurer. Une base construite à partir de données de dépositaire (*custodian data*, à partir
+  des flux de trésorerie réels transitant par les comptes gérés par l'institution, comme celle de
+  State Street) n'est en principe pas sujette au même biais de sélection, puisqu'elle capture tous
+  les investisseurs dont les comptes sont dépositaires chez elle, qu'ils communiquent ou non sur leur
+  performance. **Ce point constitue un argument logique de finance de marché, standard dans la
+  littérature sur les biais de mesure de performance des fonds non cotés (cf. par exemple Harris,
+  Jenkinson et Kaplan, *Journal of Finance*, 2014, sur les biais de constitution des bases
+  commerciales de capital-investissement), mais aucune source consultée pour cette note ne
+  démontre spécifiquement que ce biais explique l'écart Lerner/Cambridge Associates observé ici — à
+  traiter comme une explication plausible et methodologiquement fondée, non comme un fait
+  établi pour ce cas précis** *(Plausible mais peu étayé pour ce cas spécifique)*.
+- **Vitesse de restitution du capital — un indice indirect côté DPI.** La même publication Cambridge
+  Associates indique que les fonds nord-américains restituent le capital aux investisseurs plus
+  rapidement que les fonds européens (4,5 ans en moyenne contre 6,7 ans). Si ce chiffre se confirme,
+  il implique qu'à un instant T donné, un même TVPI sous-jacent se traduira par un DPI plus élevé
+  (donc un rendement plus « visible » et moins dépendant d'estimations de valorisation) pour un fonds
+  américain que pour un fonds européen comparable — un facteur de plus qui peut contribuer à
+  l'écart observé sans qu'il s'agisse d'une différence de création de valeur sous-jacente
+  *(Vérifiée - source unique)*.
+
+**Verdict retenu pour cette note** : cette contradiction reste **non tranchée** — aucune des
+explications ci-dessus n'a pu être quantifiée précisément pour rendre compte de la totalité de
+l'écart entre les deux jeux de données — mais elle est **mieux comprise** : il ne s'agit
+vraisemblablement pas de deux mesures contradictoires d'un même fait, mais de deux mesures
+répondant à des questions légèrement différentes (rendement moyen historique cumulé toutes cohortes
+confondues, contre rendement net sur fenêtre récente glissante par cohorte), appliquées de surcroît
+à des échantillons de taille très différente. Le statut *[Contredite]* attribué à cette paire de
+sources en bibliographie (Section 7.4) est maintenu, avec cette qualification méthodologique
+ajoutée.
+
+**4.4.4 L'effet de dénominateur : un mécanisme mécanique, distinct de la réglementation**
+
+Le **denominator effect** (effet de dénominateur) désigne un mécanisme par lequel une chute des
+marchés actions cotés réduit rapidement la valeur totale d'un portefeuille institutionnel (le
+« dénominateur »), alors que la valeur des actifs non cotés qu'il détient — révisée avec retard,
+sur base de modèles internes plutôt que de prix de marché quotidiens — diminue plus lentement. Le
+poids relatif du non coté dans le portefeuille augmente donc mécaniquement, ce qui peut pousser un
+investisseur institutionnel au-delà de sa limite d'allocation cible et le contraindre à freiner ses
+**nouveaux engagements** (*commitments*) jusqu'à rééquilibrage — indépendamment de toute contrainte
+réglementaire spécifique telle que Solvency II ou IORP II (cf. Section 4.1). Ce mécanisme est
+documenté de façon convergente par plusieurs sources de marché indépendantes — McKinsey, *Global
+Private Markets Review 2023* ; Bain & Company, *Global Private Equity Report 2023* ; une synthèse du
+CFA Institute (mars 2024) — au sujet du repli des nouveaux engagements observé après 2021-2022, y
+compris aux États-Unis *(Vérifiée - recoupée pour le mécanisme général ; ce n'est pas un phénomène
+spécifiquement européen)*.
+
+Une donnée plus récente suggère que l'effet ne s'est que partiellement résorbé : selon S&P Global
+Market Intelligence (22 mai 2025), environ 62 % des fonds de pension dans le monde dépassaient
+encore leur cible d'allocation au capital-investissement à la mi-2025 *(Vérifiée - source unique)*.
+
+**Ce mécanisme est-il une cause plausible du repli du financement growth-stage documenté en Section
+2.1 ?** C'est cohérent chronologiquement : Atomico (*State of European Tech 2023*) documente que la
+part des investisseurs américains dans le capital growth-stage investi en Europe est passée de 39 %
+en 2021 à 25 % en 2023, et celle des investisseurs asiatiques de 11 % à 7 % sur la même période — un
+retrait des investisseurs non-européens précisément au moment où l'effet de dénominateur aurait dû
+jouer. **Mais Atomico elle-même n'attribue pas explicitement ce retrait à l'effet de dénominateur** :
+le rapport invoque des « vents contraires macroéconomiques » de façon générale (remontée des taux
+d'intérêt, correction des multiples de valorisation technologique), sans isoler statistiquement la
+part attribuable à chaque facteur. **Ce lien causal doit donc être présenté comme plausible et
+cohérent avec la chronologie disponible, mais non établi ni quantifié séparément des autres
+explications concurrentes** *(Plausible mais peu étayé)*.
+
+**4.4.5 La loi de puissance des rendements du capital-risque, et ce qu'elle implique pour le chiffre Draghi**
+
+La performance du capital-risque, en tant que classe d'actifs, est structurellement dominée par un
+petit nombre d'investissements exceptionnels plutôt que par une performance régulièrement répartie
+— un phénomène généralement désigné **loi de puissance** (*power law*), par opposition à une
+distribution normale en cloche. Plusieurs sources convergentes documentent ce fait, bien établi dans
+la littérature professionnelle et académique : selon une analyse de Correlation Ventures portant sur
+plus de 21 000 puis plus de 27 000 financements américains (période 2004-2018), environ 65 % des
+investissements en capital-risque rendent moins que le capital investi, environ 4 % seulement
+génèrent plus de dix fois la mise, et environ 0,4 % plus de cinquante fois la mise ; selon une
+analyse portant sur le portefeuille de l'investisseur institutionnel Horsley Bridge (près de 7 000
+investissements, 1985-2015), environ 6 % des investissements, représentant 4,5 % des montants
+investis, ont généré environ 60 % du rendement total sur la période. Kaplan et Schoar (*Journal of
+Finance*, 2005) documentent par ailleurs une forte persistance de performance entre fonds successifs
+d'un même gérant, cohérente avec une hétérogénéité considérable entre gérants *(Vérifiée - recoupée
+sur le principe général de la loi de puissance ; les chiffres précis de Correlation Ventures et
+Horsley Bridge proviennent de données de marché privées non auditables publiquement, à traiter comme
+tel)*.
+
+**Implication directe pour le chiffre Draghi de 137 fonds milliardaires américains contre 11 dans
+l'Union européenne depuis 2013 (cf. Section 2.5)** : dans un monde où la performance suit une loi de
+puissance et où les investissements exceptionnels sont, ex ante, largement imprévisibles même pour
+des gérants compétents, le nombre absolu de paris effectués — nombre de fonds multiplié par la
+taille moyenne des tickets — détermine mécaniquement, à l'échelle d'un écosystème, la probabilité
+d'avoir financé l'entreprise qui deviendra l'outlier générateur de l'essentiel du rendement,
+**indépendamment de la qualité de la sélection des investisseurs**. Un écosystème disposant de six
+fois moins de capital sous gestion — la Banque centrale européenne chiffre l'encours cumulé des
+fonds de capital-risque européens à environ 150 milliards d'euros contre environ 930 milliards
+d'euros aux États-Unis *(Vérifiée - source unique)* — a mécaniquement moins de tentatives, donc
+moins de chances de capter les quelques investissements qui, selon la loi de puissance documentée
+ci-dessus, génèrent l'essentiel du rendement d'un écosystème. **Ce raisonnement est logiquement
+solide et cohérent avec les données de volume disponibles, mais aucune source consultée pour cette
+note ne le formalise et ne le teste économétriquement de façon spécifique au cas européen** — il
+doit être présenté comme un mécanisme plausible et bien argumenté, pas comme un résultat démontré
+*(Plausible mais peu étayé)*. Il apporte cependant un éclairage important, absent de la version
+précédente de cette note : le chiffre Draghi (137 contre 11), même s'il n'a toujours pas pu être
+recalculé de façon indépendante malgré une nouvelle tentative pour cette révision, n'est pas
+seulement un symptôme du problème de financement documenté en Sections 2 à 4 — il pourrait être, via
+ce mécanisme de loi de puissance, l'une de ses **causes auto-entretenues** : moins de grands fonds
+entraîne mécaniquement moins de succès démesurés, qui entraînent à leur tour moins de capital
+disponible pour la génération de fonds suivante (effet de réputation et de track record déjà évoqué
+en 4.1).
+
+**4.4.6 Continuation funds et marché secondaire GP-led : une option de liquidité encore peu développée en Europe**
+
+Un **continuation fund** (ou *continuation vehicle*) est un véhicule dans lequel un gérant de fonds
+(GP) transfère un ou plusieurs actifs de son fonds arrivant en fin de vie contractuelle (typiquement
+dix ans) vers un nouveau véhicule qu'il gère lui-même, prolongeant ainsi la détention au-delà de la
+durée initiale ; les investisseurs historiques peuvent choisir de céder leur part (liquidité
+immédiate) ou de la reconduire dans le nouveau véhicule. Il s'agit d'une transaction dite
+« GP-led » du marché secondaire, par opposition aux transactions « LP-led » classiques où un
+investisseur cède simplement sa participation à un tiers.
+
+Selon les données de marché disponibles (Jefferies, *Global Secondary Market Review* ; Lazard,
+*Secondary Market Report 2025* — deux banques d'affaires concurrentes, dont les chiffres ne
+concordent pas exactement mais convergent sur l'ordre de grandeur), l'Amérique du Nord concentre
+entre les deux tiers et les quatre cinquièmes du volume mondial des transactions secondaires
+(estimations allant de 66 % à 80 % selon la source et l'année), contre 15 % à 30 % pour l'Europe
+*(Vérifiée - recoupée sur la tendance qualitative ; chiffres précis non concordants entre les deux
+sources)*. **Une réserve méthodologique importante doit être signalée** : ces données couvrent
+l'ensemble du marché secondaire du capital-investissement, où le rachat d'entreprises (*buyout*)
+représente environ 70 % du volume des transactions GP-led selon Jefferies — aucune donnée chiffrée
+fiable et séparée, comparant spécifiquement les continuation funds de capital-risque entre Europe et
+États-Unis, n'a pu être identifiée ; c'est une lacune à signaler explicitement plutôt qu'à combler
+par extrapolation des chiffres agrégés du capital-investissement.
+
+**Pertinence pour le déficit de sorties documenté en Section 4.2** : un marché secondaire GP-led
+moins développé prive les gérants de fonds de capital-risque européens d'une option de liquidité
+intermédiaire lorsque l'introduction en bourse ou la cession stratégique tarde — ce qui, en théorie,
+aggrave la pression sur les canaux de sortie déjà documentés comme plus faibles en Europe (Section
+4.2). **C'est une inférence logique cohérente avec les données de volume disponibles, mais aucune
+source consultée ne quantifie explicitement cette contribution au déficit de sorties européen** —
+à traiter comme hypothèse plausible plutôt que fait établi *(Plausible mais peu étayé)*.
+
+**4.4.7 Carried interest et structures de « waterfall » : une nomenclature géographique trompeuse**
+
+Le **carried interest** (« carry ») est la part des plus-values nettes du fonds — généralement 20 %
+— reversée au gérant (GP) au-delà de la restitution du capital aux investisseurs, une rémunération
+incitative liée à la performance. Le **hurdle rate** (taux plancher, ou rendement préférentiel) est
+le rendement minimal, généralement exprimé en IRR annuel, que le fonds doit avoir restitué aux LPs
+avant que le GP ne commence à percevoir du carry. Le **waterfall** (cascade de distribution) est
+l'ordre contractuel dans lequel les produits de cession sont répartis entre LPs et GP : on distingue
+le waterfall dit « européen » (ou *whole-of-fund*), où le carry ne se déclenche qu'après restitution
+de l'intégralité du capital appelé et du rendement préférentiel sur l'ensemble du fonds, et le
+waterfall dit « américain » (*deal-by-deal*), où le GP peut percevoir du carry dès qu'une opération
+individuelle est rentable, avant restitution complète du capital du fonds (avec des clauses de
+*clawback* en cas de sous-performance ultérieure).
+
+**Une clarification importante, absente de la version précédente de cette note** : contrairement à
+ce que suggère la terminologie, **la dénomination « waterfall européen/américain » ne correspond pas
+à un clivage géographique réel** — c'est une convention de marché historique. De nombreux gérants
+européens utilisent des structures « américaines » et de nombreux investisseurs institutionnels
+américains imposent des structures « européennes » ; selon une enquête du cabinet d'avocats Cooley
+(« 2026 survey of private fund terms »), environ 90 % des fonds de capital-risque de l'échantillon
+étudié — à prédominance américaine — utilisent désormais un waterfall « européen », devenu le
+standard de marché dominant y compris aux États-Unis pour le capital-risque en phase d'amorçage
+*(Vérifiée - recoupée pour l'absence de correspondance géographique du nom ; le chiffre précis de
+90 % provient d'une source unique)*.
+
+Ce qui est en revanche documenté et recoupé est plus étroit : selon une base de données propriétaire
+du cabinet d'avocats Goodwin Law (29 novembre 2023), la majorité des fonds de capital-risque
+américains n'ont pas de hurdle rate, alors que celui-ci est nettement plus courant pour les fonds
+non-américains, y compris européens — un constat corroboré qualitativement par une deuxième source,
+7GC & Co, elle-même en conflit d'intérêt (fonds de capital-risque américain publiant une thèse
+explicite de déficience structurelle du capital-risque européen, à utiliser ici uniquement en
+corroboration du fait qualitatif, pas comme source principale) *(Vérifiée - recoupée pour le constat
+qualitatif ; conflit d'intérêt signalé pour l'une des deux sources)*. Une explication logique
+plausible, avancée par cette dernière source mais non vérifiée par une étude indépendante, est que le
+hurdle rate — conçu à l'origine pour le capital-investissement classique où le gérant contrôle le
+calendrier des sorties — pourrait inciter à la prudence dans un contexte de capital-risque où le
+gérant ne contrôle ni le calendrier ni la décision de sortie, en tension potentielle avec la logique
+de prise de risque que suppose la loi de puissance décrite en 4.4.5 *(Plausible mais peu étayé)*.
+Aucune source consultée n'établit de lien statistique direct entre ces différences de structure de
+rémunération et l'attractivité des fonds européens pour les investisseurs institutionnels
+internationaux — un facteur plus directement plausible, mentionné par plusieurs sources
+professionnelles sans étude causale dédiée, serait plutôt l'insuffisance des économies d'échelle des
+fonds européens (taille moyenne des fonds, cf. 4.4.5) pour absorber les tickets d'investissement
+attendus par les plus grands LPs institutionnels mondiaux.
+
 ---
 
 ## 5. Contre-argumentaire et remise en cause de la prémisse
@@ -668,7 +1240,7 @@ la réserve que l'affiliation de l'un des auteurs est alignée avec l'institutio
 également le diagnostic dominant, sans que cela invalide nécessairement la méthode employée
 *(Vérifiée - source unique)*.
 
-### 5.2 Rendement ou volume du capital ? — une question non tranchée
+### 5.2 Rendement ou volume du capital ? — une question mieux comprise, toujours non tranchée
 
 Ce point doit être traité comme non tranché, sans qu'aucune des deux positions en présence ne
 soit privilégiée :
@@ -680,14 +1252,38 @@ Une source (Josh Lerner, CEPR/VoxEU, 20 février 2026, à partir de données Sta
 rendement net des fonds de capital-risque européens de 8,6 %, contre 14,6 % pour les fonds
 américains. Une autre source (Cambridge Associates, rapportée par Invest Europe et par le média
 Sifted, 2024) indique à l'inverse une surperformance du capital-risque européen sur dix ans
-(20,77 % contre 18,18 %) et sur quinze ans (16,57 % contre 16,09 %) ; les données PitchBook, quant
-à elles, présentent une forte volatilité selon l'horizon retenu. Aucune réconciliation
-méthodologique entre ces jeux de données n'a été identifiée. Cette question doit être traitée
-comme non tranchée : les deux hypothèses restent également défendables en l'état des sources, ce
-qui n'est pas neutre pour l'action publique — soutenir la taille des fonds ne répond pas au même
-diagnostic que soutenir leur discipline d'investissement *(Statut : [Contredite] — les deux
-chiffrages se contredisent frontalement ; aucun des deux ne doit être présenté seul comme un fait
-établi)*.
+(20,77 % contre 18,18 %) et sur quinze ans (16,57 % contre 16,09 %) — mais, sur un troisième horizon
+publié par la même source, une infériorité à vingt ans (12,87 % contre 13,03 %) ; les données
+PitchBook, quant à elles, présentent une forte volatilité selon l'horizon retenu. **La Section 4.4
+(nouvelle dans cette révision) qualifie cette contradiction de façon plus approfondie** : elle
+n'a pas pu être tranchée, mais elle est désormais mieux comprise comme résultant probablement de
+choix méthodologiques différents plutôt que d'une divergence de mesure sur un même objet —
+agrégation depuis l'origine toutes cohortes confondues contre fenêtre glissante par cohorte
+récente (cf. 4.4.3 pour la distinction entre IRR agrégé et IRR par vintage year), taille
+d'échantillon très inégale entre l'Europe et les États-Unis (environ onze fois moins de fonds
+européens dans l'échantillon Cambridge Associates), et risque de biais de sélection propre aux
+bases construites par déclaration volontaire des gérants. Aucune de ces explications n'a pu être
+quantifiée pour rendre compte de la totalité de l'écart, et aucune réconciliation méthodologique
+formelle entre les deux jeux de données n'a été publiée par leurs auteurs respectifs. Cette
+question doit donc rester traitée comme non tranchée : les deux hypothèses restent également
+défendables en l'état des sources, ce qui n'est pas neutre pour l'action publique — soutenir la
+taille des fonds ne répond pas au même diagnostic que soutenir leur discipline d'investissement
+*(Statut : [Contredite] — les deux chiffrages se contredisent frontalement ; aucun des deux ne doit
+être présenté seul comme un fait établi ; voir Section 4.4.3 pour le détail des pistes
+d'explication méthodologique)*.
+
+**Une deuxième contradiction du même type, découverte lors de cette révision, s'ajoute à celle-ci.**
+Le désaccord ne se limite pas à la question du rendement : en Section 2.2, une divergence
+structurellement analogue est documentée entre le chiffre PitchBook publié directement (66,2 Md€
+pour 2025) et le chiffre KPMG *Venture Pulse* pour la même année et le même périmètre (85,3 Md$),
+alors que KPMG utilise explicitement PitchBook comme fournisseur unique de données. Deux
+publications reposant sur la même base primaire aboutissant à des chiffres non conciliés, sans
+explication méthodologique publique : c'est un schéma qui se répète au moins deux fois dans le
+corpus rassemblé pour cette note (rendement des fonds, et volume de financement), ce qui suggère
+que ce type de divergence non résolue entre publications d'un même écosystème de données n'est pas
+un accident isolé, mais une caractéristique structurelle du marché de la donnée sur le
+capital-risque européen — un point à garder à l'esprit pour toute lecture future de ce type de
+chiffres au-delà du périmètre de cette note.
 
 ### 5.3 La fragmentation du marché intérieur, cause alternative ou complémentaire
 
@@ -797,8 +1393,38 @@ les conseils d'administration du FEI et de la BEI en décembre 2025, la taille f
 attendue lors d'un premier closing au second semestre 2026 *(Vérifiée - recoupée pour les faits
 structurels — dates et montants annoncés, corroborés par plusieurs médias indépendants — mais les
 chiffres eux-mêmes restent de l'auto-reporting institutionnel de la BEI et du FEI, configuration
-de juge et partie ; aucune évaluation d'impact indépendante n'a été trouvée pour ETCI 1 malgré
-trois années de recul)*.
+de juge et partie)*.
+
+**Une évaluation d'ETCI 1 a été localisée pour cette révision — absente de la version précédente
+de cette note, qui concluait à l'absence totale d'évaluation.** Il s'agit de *« Evaluation of
+ETCI 1.0 — Final report — Public version »*, réalisée par le cabinet de conseil Roland Berger pour
+le compte du FEI et datée du 22 août 2025. **Un conflit d'intérêt doit être signalé immédiatement,
+dans les termes du rapport lui-même** : Roland Berger précise avoir été « contracté et rémunéré par
+le FEI » pour cette évaluation — ce n'est donc pas un audit indépendant au sens de la Cour des
+comptes européenne (cf. 6.6bis ci-dessous), mais une évaluation à mi-parcours commandée et financée
+par le gestionnaire du programme qu'elle évalue. Une limite méthodologique supplémentaire, reconnue
+par le rapport lui-même : l'évaluation repose sur une vingtaine d'entretiens avec les gestionnaires
+de fonds et les représentants des États membres contributeurs, sans entretien direct avec les
+scale-ups elles-mêmes — les informations sur l'impact réel proviennent donc des intermédiaires
+financiers ayant un intérêt à la poursuite du programme, et non des bénéficiaires finaux.
+
+Les chiffres qu'elle avance, arrêtés au 31 décembre 2024, sont néanmoins plus précis que
+l'auto-reporting institutionnel disponible jusqu'ici : sur un engagement total de 3,55 milliards
+d'euros (3,4 milliards mobilisables après déduction des coûts), 2,4 milliards d'euros avaient été
+approuvés sur 10 fonds (70 % de l'objectif de 15 fonds), dont 2,1 milliards déjà engagés
+contractuellement sur 8 fonds. **Le déploiement effectif vers les scale-ups elles-mêmes — et non
+vers les fonds intermédiaires — n'atteignait toutefois qu'environ 10 % de l'objectif final**, soit
+environ 1,7 à 1,8 milliard d'euros investis dans 25 scale-ups au total. Le rapport reconnaît
+explicitement qu'« il n'y a pas encore assez de recul pour évaluer l'impact sur les scale-ups » et
+que « le taux de rendement interne [IRR] final doit encore être évalué ». Sa conclusion générale est
+« globalement positive » et recommande le lancement d'une seconde phase — recommandation cohérente
+avec le lancement effectif d'ETCI 2.0 documenté ci-dessus, mais émanant des mêmes parties prenantes
+(gestionnaires de fonds et États membres) qui bénéficient de la poursuite du programme
+*(Vérifiée - source unique ; conflit d'intérêt explicite et documenté par la source elle-même)*.
+**Le constat central de la version précédente de cette note reste donc globalement valide** —
+aucune évaluation véritablement indépendante (ex post, sans lien contractuel avec le FEI) n'existe
+à ce jour pour ETCI — mais doit être nuancé : une évaluation tierce à mi-parcours existe désormais,
+avec des chiffres de déploiement plus précis que la simple communication institutionnelle.
 
 ### 6.3 InvestEU
 
@@ -806,7 +1432,15 @@ Le cadre InvestEU (2021-2027) repose sur une garantie de 26,2 milliards d'euros.
 (dédié au financement de croissance, repris sous InvestEU, appel clos le 31 janvier 2024) a
 réservé 300 millions d'euros pour 18 candidatures reçues. S'y ajoute le SME IPO Fund (ou
 *InvestEU IPO Initiative*), destiné au soutien pré-introduction en bourse *(Vérifiée - source
-unique institutionnelle)*.
+unique institutionnelle)*. Une recherche menée pour cette révision n'a permis de retrouver que des
+annonces individuelles éparses de signatures de fonds ESCALAR (par exemple avec le gestionnaire
+suédois eEquity, ou un investissement du FEI dans le fonds italien DaVinci Growth Capital), sans
+bilan consolidé rendant compte de l'issue des 18 candidatures reçues ni du montant total
+effectivement décaissé sur les 300 millions d'euros réservés — une lacune de transparence à
+signaler. Le SME IPO Fund, quant à lui, apparaît toujours au stade de l'étude de faisabilité
+(document de la Commission européenne intitulé « A Public-Private Fund to Support the EU IPO
+Market for SMEs ») plutôt que d'un instrument opérationnel à ce jour (août 2026) : il ne doit pas
+être présenté comme un fonds actif.
 
 ### 6.4 Rapport Draghi
 
@@ -824,7 +1458,33 @@ Le rapport Letta (« Much more than a market », remis les 17-18 avril 2024) pro
 l'épargne et des investissements ». Il indique que l'Union européenne disposerait de 33 000
 milliards d'euros d'épargne privée *(Vérifiée - recoupée)*. Le chiffre souvent associé de « environ
 300 milliards d'euros par an » qui seraient détournés vers d'autres marchés est, comme détaillé en
-Section 5.5, **non vérifiable** et ne doit pas être cité comme un fait établi.
+Section 5.5, **non vérifiable** et ne doit pas être cité comme un fait établi. Un élément
+supplémentaire, trouvé lors de cette révision, va dans le même sens de prudence : deux documents
+d'analyse indépendants sur le rapport Letta — un résumé de l'Institute for European Finance (IEF,
+mai 2024) et une note du think tank britannique Centre for European Reform (CER, 23 avril 2024) —
+ont pu être lus directement, et **ni l'un ni l'autre ne reprend le chiffre des « 300 milliards
+d'euros détournés »**, alors même que l'un des deux (le CER) consacre une section entière à
+discuter la partie du rapport Letta relative à l'épargne. C'est un indice supplémentaire, bien que
+non définitif, que ce chiffre n'occupe pas une place centrale ou clairement sourcée dans le rapport
+original *(Vérifiée - recoupée pour l'absence du chiffre dans ces deux résumés indépendants)*.
+
+**Une critique indépendante de la prémisse même de cette partie du rapport Letta, à faire remonter
+en Section 5.** La note du CER va plus loin qu'un simple silence sur le chiffre contesté : elle
+conteste la lecture même du phénomène que le rapport Letta présente comme un problème. Citation
+directe : « quand, comme le déplore le rapport, l'épargne européenne s'écoule vers l'Amérique,
+c'est une conséquence naturelle de la position de l'Europe en tant qu'épargnant net avec un large
+excédent commercial, et de la position des États-Unis en tant que consommateur net en déficit.
+Inverser cela nécessiterait d'encourager la consommation, pas l'épargne. » Autrement dit, ce qui est
+présenté comme une anomalie à corriger (des capitaux qui « fuient » vers les marchés américains)
+pourrait n'être, pour tout ou partie, que la contrepartie comptable ordinaire d'un excédent
+commercial européen structurel — une identité macroéconomique de base (l'épargne nette d'une zone
+se retrouve nécessairement investie ailleurs si elle dépasse l'investissement domestique), pas
+nécessairement le symptôme d'une défaillance de marché *(Vérifiée - source unique ; source sans
+conflit d'intérêt identifié — think tank indépendant, ne portant pas de dispositif concurrent à
+défendre)*. **Cette objection ne concerne pas seulement le rapport Letta : elle s'applique, au
+moins en partie, au narratif plus large du « capital qui fuit l'Europe » mobilisé ailleurs dans
+cette note (Section 4.2 notamment)** — un point à intégrer explicitement à la discussion sur la
+robustesse de la prémisse en Section 5.
 
 ### 6.6 Le « 28e régime » / « EU Inc. »
 
@@ -844,6 +1504,77 @@ Half-Naked 28th Regime ») comme étant en retrait par rapport à l'ambition ini
 Draghi et Letta. Ce contre-poids doit être cité explicitement, et non simplement mentionné en
 passant.
 
+### 6.6bis Une contre-expertise indépendante : les rapports de la Cour des comptes européenne
+
+**Découverte majeure de cette révision** : la Cour des comptes européenne (European Court of
+Auditors, ECA) — une institution qui, à la différence de la BEI et du FEI, n'est ni gestionnaire ni
+partie prenante financière des dispositifs qu'elle audite — a produit deux rapports spéciaux
+directement pertinents pour cette note, déjà identifiés mais non exploités dans la version
+précédente (cf. bibliographie, ancienne section 7.5). Les deux ont pu être lus intégralement pour
+cette révision.
+
+**Rapport spécial 17/2019, « Interventions de l'UE gérées de façon centralisée en matière de
+capital-risque : besoin d'une orientation plus claire »** (octobre 2019). Cet audit porte sur les
+six instruments de capital-risque gérés de façon centralisée par la Commission depuis 1998 (dont le
+FEIS/EFSI, mis en œuvre par le FEI) — antérieurs à ETCI et ESCALAR, mais relevant de la même
+architecture institutionnelle. Ses constats recoupent, avec six ans d'avance, plusieurs limites déjà
+signalées ailleurs dans cette note :
+- La Commission a augmenté son soutien au capital-risque **sans évaluation complète de la capacité
+  d'absorption du marché**, reconnaissant elle-même l'absence de consensus académique sur la nature
+  du problème — « no consensus in the academic literature on whether the low levels of venture
+  capital investments [...] are predominantly a supply or a demand-side problem » — un écho direct
+  du débat non tranché en Section 5.1 de cette note.
+- **Concentration géographique persistante** : à mi-2018, douze États membres n'avaient reçu aucun
+  investissement des fonds de capital-risque adossés à l'UE, la France, l'Allemagne et le
+  Royaume-Uni concentrant à eux seuls la moitié des montants investis — la Cour concluant elle-même
+  que cibler les plus grandes économies « n'aide pas à développer un marché européen du
+  capital-risque », un constat qui recoupe directement l'hétérogénéité intra-européenne documentée
+  en Section 3.
+- **Rendements très faibles sur la période auditée** : rendement annuel moyen des fonds européens
+  soutenus sous 10 % sur la décennie, parfois négatif (exemple chiffré : perte nette de 12 millions
+  d'euros sur 101 millions investis pour l'un des dispositifs les plus anciens).
+- Gestion du FEI critiquée : délais d'instruction supérieurs à douze mois pour 45 % des candidatures
+  selon l'enquête de la Cour auprès des gestionnaires de fonds ; chevauchements entre mandats
+  gérés par le FEI ; aucune économie d'échelle observée sur les frais malgré vingt ans d'expérience
+  accumulée.
+
+*(Vérifiée - recoupée, document primaire lu intégralement — source institutionnelle indépendante,
+sans conflit d'intérêt identifié)*. **Limite de pertinence à signaler** : ce rapport couvre la
+période 1998-2018/2020, donc antérieure à ETCI et ESCALAR ; il ne les évalue pas directement, mais
+documente des faiblesses récurrentes du même dispositif institutionnel (gestion FEI, absence de
+quantification du besoin de financement) que l'évaluation Roland Berger d'ETCI 1.0 (cf. 6.2)
+reproduit presque à l'identique six ans plus tard — y compris sur l'absence persistante de
+quantification officielle du besoin de financement, l'évaluation Roland Berger s'appuyant
+elle-même sur une estimation privée d'Atomico faute de chiffrage officiel européen.
+
+**Rapport spécial 07/2025, sur le Fonds européen pour les investissements stratégiques (FEIS/EFSI)**
+(2025). Ce rapport porte sur l'EFSI, le prédécesseur direct d'InvestEU (2015-2022), et non
+directement sur InvestEU, ETCI ou ESCALAR — mais la Cour précise elle-même que ses observations et
+recommandations sont transposables à « tout autre programme utilisant une garantie budgétaire de
+l'UE, y compris InvestEU » (§III, §16), ce qui en fait une pièce indirecte mais pertinente pour
+cette note. Son constat le plus significatif : **les 503 milliards d'euros d'investissement
+mobilisé déclarés par l'EFSI (contre une cible de 500 milliards) étaient en réalité surestimés de
+131 milliards d'euros, soit 26 %** — en raison de financements n'ayant jamais atteint les
+bénéficiaires finaux mais comptabilisés comme mobilisés, d'investissements d'autres instruments
+européens incorrectement attribués à l'EFSI, et d'annulations partielles non répercutées. La Cour
+relève par ailleurs que l'« additionnalité » du dispositif (la démonstration que les fonds publics
+ont réellement généré un investissement qui n'aurait pas eu lieu sans eux, plutôt que d'évincer un
+financement privé qui aurait eu lieu de toute façon — l'effet dit de *crowding-out*) n'a jamais fait
+l'objet d'une analyse ex post rigoureuse par la Commission, reposant principalement sur une
+classification interne qualitative de la BEI *(Vérifiée - recoupée, document primaire lu
+intégralement)*.
+
+**Pertinence directe pour cette note** : ce rapport constitue une pièce indépendante et récente sur
+la fiabilité des effets de levier et multiplicateurs auto-déclarés par le groupe BEI/FEI pour ses
+instruments phares — exactement le type de métrique (effet de levier « x4-5 », montants
+« mobilisés ») mise en avant dans l'évaluation Roland Berger d'ETCI 1.0 (cf. 6.2) et dans les
+communiqués ESCALAR (cf. 6.3), sans qu'aucun audit ECA équivalent n'ait encore porté sur ces
+instruments spécifiques. Il est donc raisonnable de signaler, par analogie et avec la prudence que
+cela suppose, que la méthode de calcul du multiplicateur telle qu'employée pour le prédécesseur
+direct de ces programmes a été jugée surestimée de plus d'un quart par un audit indépendant — ce qui
+invite à une lecture prudente des chiffres de levier avancés pour ETCI/ESCALAR tant qu'aucun audit
+équivalent n'a été mené sur ces derniers spécifiquement.
+
 ### 6.7 Point de vigilance terminologique
 
 Trois initiatives aux noms proches ne doivent pas être confondues : « Scale-up Europe »
@@ -854,13 +1585,26 @@ EQT).
 
 ### 6.8 Conclusion de section
 
-Le seul dispositif du corpus disposant d'un recul suffisant pour une évaluation empirique, même
-partielle, est le Mansion House Compact britannique (cf. 4.1) — un dispositif hors Union
-européenne, mais structurellement comparable dans sa logique d'engagement volontaire. Or ses
-résultats sont nettement inférieurs à sa cible. C'est le signal empirique le plus solide dont on
-dispose sur l'efficacité probable des dispositifs incitatifs non contraignants, et il invite à la
-prudence plutôt qu'à l'optimisme sur l'ensemble des dispositifs présentés dans cette section — tous
-trop récents pour être jugés sur pièces à ce jour.
+Le seul dispositif du corpus disposant d'un recul suffisant pour une évaluation empirique
+directement centrée sur l'engagement volontaire d'investisseurs institutionnels est le Mansion
+House Compact britannique (cf. 4.1) — un dispositif hors Union européenne, mais structurellement
+comparable dans sa logique. Or ses résultats sont nettement inférieurs à sa cible. C'est un signal
+empirique important sur l'efficacité probable des dispositifs incitatifs non contraignants, et il
+invite à la prudence plutôt qu'à l'optimisme.
+
+**Cette révision ajoute un second signal empirique, cette fois directement issu de l'architecture
+institutionnelle européenne elle-même** : les rapports de la Cour des comptes européenne (cf.
+6.6bis), seule source du corpus rassemblé pour cette note émanant d'un organe véritablement
+indépendant des gestionnaires de dispositifs (contrairement à l'auto-reporting BEI/FEI et même à
+l'évaluation Roland Berger d'ETCI 1.0, commanditée par le FEI), documentent des faiblesses
+récurrentes — absence de quantification rigoureuse du besoin de financement, concentration
+géographique persistante, surestimation des effets de levier auto-déclarés — qui se retrouvent, à
+des degrés divers, dans le seul dispositif où une évaluation tierce (même non pleinement
+indépendante) a pu être obtenue pour cette note, ETCI 1.0. Combinés, ces deux signaux empiriques
+indépendants — l'un britannique et volontaire, l'autre européen et institutionnel — pointent dans la
+même direction et invitent à une lecture prudente de l'ensemble des dispositifs présentés dans
+cette section, tous par ailleurs trop récents pour être jugés sur pièces avec le recul nécessaire à
+ce jour.
 
 ---
 
@@ -868,21 +1612,26 @@ trop récents pour être jugés sur pièces à ce jour.
 
 Les sources sont classées par statut de fiabilité. Chaque entrée précise le type de source, son
 auteur ou institution, son année, et le conflit d'intérêt éventuel identifié au cours de la
-recherche. Rappel : l'ensemble de ces sources a été vérifié par recoupement de résultats de
-recherche indépendants, non par consultation directe des documents primaires (cf. introduction).
+recherche. Une partie de ces sources a pu être consultée directement pour cette révision (mention
+« lu(e) directement » ou « lu(e) intégralement » dans l'entrée concernée) ; les autres reposent sur
+un recoupement de résultats de recherche indépendants, l'accès direct à leur document primaire
+n'ayant pas pu être obtenu (cf. introduction pour le détail des sources encore inaccessibles).
 
 ### 7.1 Sources [Vérifiée - recoupée]
 
 - OCDE — définition statistique de la « high-growth firm »/« scaler », reprise par la Commission
   européenne (donnée méthodologique institutionnelle).
-- Atomico, *State of European Tech* (éditions 2019-2025) et PitchBook, *European Venture Report* —
-  tendance du financement tech européen (pic 2021, chute, plateau depuis 2023) ; comptage de
-  licornes actives en Europe pour PitchBook (229).
+- Atomico, *State of European Tech* (éditions 2023, 2024, 2025, consultées directement pour cette
+  révision) et PitchBook, *European Venture Report* — tendance générale du financement tech
+  européen (pic 2021, chute 2022-2023) ; comptage de licornes actives en Europe pour PitchBook
+  (229). La forme exacte de la trajectoire 2023-2025 (plateau ou courbe en U) dépend en revanche de
+  la source, cf. 7.2.
 - Dealroom — comptage cumulé de licornes en Europe (606) ; explication de l'écart avec PitchBook
   (comptage cumulé contre comptage actif).
-- Hurun Research Institute, *Global Unicorn Index* (cutoff 1er janvier 2025) — comptage mondial de
-  licornes (1 523, dont 758 aux États-Unis) et explication de l'écart avec CB Insights/PitchBook
-  (périmètre d'inclusion, ex. Ant Group).
+- Hurun Research Institute, *Global Unicorn Index* (éditions au 1er janvier 2025 et au 25 juin
+  2026, les deux consultées directement pour cette révision) — comptage mondial de licornes (1 523
+  puis 1 603) et explication de l'écart avec CB Insights/PitchBook (périmètre d'inclusion, ex. Ant
+  Group) ; comptage de licornes chinoises (343 puis 381) et indiennes (61).
 - EIOPA (Autorité européenne des assurances et des pensions professionnelles) — cadre IORP II et
   principe de gestion prudente ; réactions documentées de l'EFAMA et de PensionsEurope (parties
   prenantes intéressées à l'assouplissement des règles).
@@ -892,10 +1641,17 @@ recherche indépendants, non par consultation directe des documents primaires (c
   de bourses technologiques paneuropéennes ou nationales disparues.
 - Rapport Draghi (2024) — fragmentation réglementaire du marché unique (27 cadres nationaux),
   vérifiée sur le principe (source institutionnelle, cf. aussi 7.2 pour les chiffres précis du même
-  rapport).
+  rapport — le texte intégral du rapport n'a pas pu être consulté directement malgré plusieurs
+  tentatives pour cette révision, l'accès étant bloqué techniquement sur les miroirs testés).
 - Rapport Letta (2024) — chiffre des 33 000 milliards d'euros d'épargne privée de l'UE (à
   distinguer du chiffre des « 300 milliards d'euros détournés », classé [Non vérifiable], cf.
-  7.3).
+  7.3) ; absence de ce même chiffre contesté dans deux résumés indépendants du rapport lus
+  directement pour cette révision (IEF, CER).
+- Centre for European Reform (CER), *« Enrico Letta's report: More than a market, but less than an
+  agenda »*, 23 avril 2024 — lu directement pour cette révision ; critique de la lecture du rapport
+  Letta sur l'épargne détournée vers les États-Unis comme conséquence mécanique de la position
+  excédentaire commerciale de l'Europe plutôt que comme défaillance de marché. Source sans conflit
+  d'intérêt identifié.
 - Commission européenne, COM(2026) 321 final et SWD(2026) 321 (proposition de « 28e régime »/« EU
   Inc. », 18 mars 2026) — documents primaires localisés et corroborés par plusieurs sources
   indépendantes ; conflit d'intérêt structurel signalé pour l'analyse d'impact ex ante, la
@@ -907,6 +1663,49 @@ recherche indépendants, non par consultation directe des documents primaires (c
   FEI, Commission européenne, cabinets de conseil) — établi sur le principe.
 - Scale-up Europe initiative (France, 2020-2021) — faits de lancement et de calendrier ; l'absence
   de bilan officiel de mise en œuvre relève en revanche d'une source unique.
+- Banque européenne d'investissement, *The scale-up gap — Financial market constraints holding
+  back innovative firms in the European Union*, 30 janvier 2024 — **document lu intégralement pour
+  cette révision** (accès PDF direct). Écart de financement Europe/États-Unis (50 % de capital en
+  moins à 10 ans ; facteur 6 à 8 selon le périmètre UE ou UE+UK ; un tiers en part du PIB ou de la
+  formation brute de capital fixe ; facteur 4,4 pour le late-stage C+) ; écart croissant avec la
+  taille de l'entreprise (50 %/15 %/11 % du nombre d'entreprises américaines selon la tranche de
+  valorisation) ; part de la Chine (40 %), des États-Unis (52 %), du Royaume-Uni (3 %) et de l'UE
+  (5 %) dans le capital-risque mondial levé sur dix ans. Conflit d'intérêt : la BEI déploie ensuite
+  l'ETCI pour combler cet écart (juge et partie) ; le FEI, qui coproduit ce diagnostic, soutient par
+  ailleurs 40 à 50 % des start-up soutenues par capital-risque en Europe dans une année typique.
+  Limite méthodologique reconnue par les auteurs eux-mêmes, et répétée de façon quasi systématique
+  dans le document (plus d'une dizaine d'occurrences) : les données PitchBook utilisées n'ont pas
+  été revues par les analystes de PitchBook.
+- Banque centrale européenne, *« Exploring the investor landscape for venture capital »*, encadré
+  de *Financial Integration and Structure in the Euro Area 2026*, mai 2026 — lu directement pour
+  cette révision. Composition des investisseurs de fonds de capital-risque (33 % d'entités
+  publiques dans l'UE contre 4 % aux États-Unis) ; allocation des fonds de pension au
+  capital-risque (0,03 % des actifs aux États-Unis contre 0,01 % en Europe) ; part des actifs IORP
+  en fonds alternatifs (4 % sur 40 % alloués à des fonds d'investissement) ; taille cumulée des
+  fonds de capital-risque (environ 150 Md€ dans l'UE contre environ 930 Md€ aux États-Unis) ;
+  adoption du régime EuVECA (29 % des fonds identifiés) ; part des investissements des fonds de
+  l'UE réalisés hors UE (plus de 50 %, contre 20 % pour les fonds américains hors des États-Unis).
+- Cour des comptes européenne, rapport spécial 17/2019, *« Interventions de l'UE gérées de façon
+  centralisée en matière de capital-risque : besoin d'une orientation plus claire »*, octobre 2019
+  — **lu intégralement pour cette révision**. Absence de quantification rigoureuse du besoin de
+  financement par la Commission ; concentration géographique persistante (douze États membres sans
+  aucun investissement à mi-2018 ; France, Allemagne, Royaume-Uni concentrant la moitié des
+  montants) ; rendements moyens inférieurs à 10 % sur la décennie auditée ; délais d'instruction du
+  FEI supérieurs à douze mois pour 45 % des candidatures. Source institutionnelle indépendante,
+  sans conflit d'intérêt identifié (à la différence de la BEI/FEI, la Cour n'est ni gestionnaire ni
+  partie prenante financière des dispositifs qu'elle audite).
+- Cour des comptes européenne, rapport spécial 07/2025, sur le Fonds européen pour les
+  investissements stratégiques (FEIS/EFSI) — **lu intégralement pour cette révision**. Surestimation
+  de 131 milliards d'euros (26 %) de l'investissement mobilisé déclaré (503 Md€ contre une cible de
+  500 Md€) ; absence d'analyse ex post rigoureuse de l'additionnalité par la Commission. Porte sur
+  l'EFSI, prédécesseur direct d'InvestEU (pas sur InvestEU/ETCI/ESCALAR directement), mais la Cour
+  indique explicitement que ses conclusions sont transposables à InvestEU. Même statut d'indépendance
+  que le rapport 17/2019 ci-dessus.
+- Organisation internationale pour les migrations (OIM), *policy brief* sur le travail
+  transfrontalier et la mobilité intra-UE, mai 2024 — confirmation institutionnelle que l'absence de
+  coordination fiscale (distincte de la coordination de la sécurité sociale par le règlement (CE)
+  883/2004) est un frein à la mobilité intra-UE ; source institutionnelle sans conflit d'intérêt
+  identifié.
 
 ### 7.2 Sources [Vérifiée - source unique]
 
@@ -916,20 +1715,22 @@ recherche indépendants, non par consultation directe des documents primaires (c
 - Définition de « licorne » (Dealroom/Atomico/CB Insights/PitchBook/Hurun) — recoupée pour la
   définition elle-même ; origine du terme « centaure » attribuée à Bessemer Venture Partners
   (fonds de capital-risque) — terminologie de marché, non institutionnelle.
-- Quas, Mason, Compañó, Testa et Gavigan, « The scale-up finance gap in the EU: Causes,
-  consequences, and policy solutions », *European Management Journal*, vol. 40(5), 2022 (également
-  publié comme rapport JRC/Commission européenne) — étude académique à comité de lecture, texte
-  intégral non consulté directement dans l'environnement de recherche utilisé.
-- BEI (Banque européenne d'investissement), « The scale-up gap », 30 janvier 2024 — écart de
-  financement Europe/États-Unis (50 % de capital en moins à 10 ans, facteur 6 global, un tiers en
-  part du PIB, facteur 4,4 pour le late-stage C+). Conflit d'intérêt : la BEI déploie ensuite
-  l'ETCI pour combler cet écart (juge et partie). Limite méthodologique reconnue par les auteurs
-  eux-mêmes : les données PitchBook utilisées ne sont pas auditées par PitchBook.
+- Quas, Mason, Compañó, Gavigan et Testa, « Tackling the Scale-up Gap » (rapport JRC127232, EUR
+  30948 EN, Commission européenne, 2021) — **précurseur lu intégralement pour cette révision** (69
+  pages, accès PDF direct via le dépôt institutionnel de l'Université de Glasgow) ; base du texte
+  ultérieurement publié en 2022 dans *European Management Journal*, vol. 40(5), sous le titre « The
+  scale-up finance gap in the EU: Causes, consequences, and policy solutions ». La version finale
+  publiée en revue à comité de lecture n'a en revanche pas pu être consultée directement (accès
+  bloqué sur les miroirs testés) — statut maintenu à [Vérifiée - source unique] par prudence,
+  malgré la lecture directe du document de travail précurseur.
 - FMI, *Working Paper* 2024/146 (Arnold, Claveres et Frie), « Stepping Up Venture Capital to
-  Finance Innovation in Europe », juillet 2024 — 0,3 % du PIB de l'UE investi en capital-risque
-  par an sur la dernière décennie ; deux tiers des sorties par IPO de start-up de l'UE en 2023 hors
-  UE. Rappel : un document de travail du FMI reflète les vues de ses auteurs, non une position
-  officielle de l'institution.
+  Finance Innovation in Europe », juillet 2024 — **lu intégralement pour cette révision** (accès
+  PDF direct). 0,3 % du PIB de l'UE investi en capital-risque par an sur la dernière décennie, soit
+  moins d'un tiers de la moyenne américaine, avec un écart de collecte de fonds chiffré à environ
+  800 milliards de dollars sur la décennie (fonds de capital-risque américains ayant levé 800 Md$
+  de plus que leurs homologues européens) ; deux tiers des sorties par IPO de start-up de l'UE en
+  2023 hors UE. Rappel : un document de travail du FMI reflète les vues de ses auteurs, non une
+  position officielle de l'institution.
 - Rapport Draghi, « The future of European competitiveness », 9 septembre 2024 — chiffre des 137
   fonds de capital-risque milliardaires levés aux États-Unis contre 11 dans l'UE depuis 2013 (non
   recalculé de façon indépendante par aucune source consultée) ; besoin d'investissement estimé de
@@ -940,15 +1741,52 @@ recherche indépendants, non par consultation directe des documents primaires (c
   Insights (comptage mondial au premier trimestre 2026, environ 1 230-1 300, chiffre imprécis) ;
   Atomico (comptage européen de licornes, variant entre 358 et « plus de 400 » selon le passage du
   même rapport de novembre 2025).
-- Chiffres de financement tech européen pour 2023 pris individuellement : Atomico (43-47 Md$,
-  révisé à la baisse d'environ 9 % entre éditions) ; Dealroom (63 Md$) ; KPMG *Venture Pulse* (67,6
-  Md$) ; PitchBook (57,1-61,4 Md€, incohérence interne non résolue) ; Invest Europe (12,9 Md€,
-  périmètre non comparable aux autres). Explication partielle de l'écart Atomico/Dealroom (biotech,
-  transactions secondaires, dette, subventions, Israël) — à confiance modérée.
-- British Business Bank — financement growth-stage au Royaume-Uni (10,8 Md£ en 2024) et British
-  Patient Capital (2,5 Md£, cible 7,5 Md£).
-- Données de marché nationales (France, Allemagne, Suède, Pologne, Espagne) — levées de fonds par
-  juridiction (Section 3.1), méthodologies des agrégateurs non systématiquement identifiées.
+- Chiffres de financement tech européen pris individuellement, mis à jour et étendus à 2024-2025
+  pour cette révision : pour 2023, Atomico (43-47 Md$, chaîne de révisions non monotone — hausse
+  puis baisse, cf. Section 2.2) ; Dealroom (63 Md$) ; KPMG *Venture Pulse* (67,6 Md$) ; PitchBook
+  (57,1-61,4 Md€, incohérence interne non résolue) ; Invest Europe (12,9 Md€, périmètre non
+  comparable aux autres). Pour 2025 : Atomico (44 Md$) ; Crunchbase (58 Md$, méthodologie de
+  conversion de change propre) ; Dealroom (63,8 Md$) ; PitchBook (66,2 Md€) ; KPMG *Venture Pulse*
+  (85,3 Md$, texte explicite du rapport, lu intégralement pour cette révision — 104 pages).
+  Explication partielle de l'écart Atomico/Dealroom (biotech, transactions secondaires, dette,
+  subventions, Israël) — confiance revue à la baisse pour cette révision (de « modérée » à
+  « faible-modérée »), Atomico précisant elle-même combiner enquête propre et données de plusieurs
+  fournisseurs plutôt que simplement filtrer Dealroom.
+- Divergence PitchBook/KPMG pour 2025 (66,2 Md€ contre 85,3 Md$ pour un même périmètre européen,
+  alors que KPMG utilise exclusivement des données PitchBook comme fournisseur unique selon sa
+  propre méthodologie) — découverte de cette révision, cf. 7.4 pour son statut [Contredite].
+- Crunchbase News — financement tech européen 2025 (58 Md$, +9 % sur un an) ; financement
+  nord-américain 2025 (+46 % sur un an, repère de contraste) ; financement en Asie 2025 (67,5 Md$,
+  -6 % sur un an, dont 30,8 Md$ en phase avancée) ; ces derniers chiffres asiatiques nouvellement
+  intégrés en Section 2.6bis.
+- KPMG *Venture Pulse* Q4 2025 — lu intégralement pour cette révision (104 pages). Méthodologie
+  confirmée : KPMG n'a pas de base de données propre et utilise exclusivement PitchBook comme
+  fournisseur de données de capital-risque. Données Chine (plus bas niveau depuis une décennie en
+  2025), Inde (stable), Japon (record annuel, plus de 5,8 Md$) ; les totaux annuels précis par pays
+  asiatiques recalculés à partir des graphiques trimestriels du rapport comportent une marge
+  d'erreur estimée à environ 10 % (écart constaté entre la somme des trimestres et le total annuel
+  explicite pour l'Europe) et doivent être cités avec cette réserve. Conflit d'intérêt indirect :
+  cabinet de conseil et d'audit vendant des services aux entreprises de croissance.
+- British Business Bank, *Small Business Equity Tracker 2025* (24 juin 2025) — financement
+  growth-stage au Royaume-Uni (10,8 Md£ en 2024, -2,5 %, 2 048 deals, -15,1 %) et Londres (61 % de
+  la valeur investie, en repli par rapport au pic de 73 % en 2020) ; British Patient Capital (2,5
+  Md£ de dotation propre, cible de 7,5 Md£ incluant le co-investissement privé catalysé — niveau
+  d'avancement précis vers cette cible non disponible dans une métrique directement comparable).
+- EY, *Startup Barometer Germany* (14 janvier 2025, environ 7,0 Md€, +17 %, 755 tours) et KfW
+  Research, *Venture Capital-Dashboard* T4 2024 (institution publique fédérale, 7,4 Md€, +4 %,
+  1 407 tours contre 1 136 en 2023) — deux séries distinctes et non interchangeables pour
+  l'Allemagne, à ne pas fusionner (correction apportée en Section 3.1 lors de cette révision).
+- SpainCap, rapport annuel 2025 — capital-investissement total en Espagne (7 015,4 M€, record
+  historique) et capital-risque spécifiquement (1 904 M€, +73 %) ; à distinguer du *Spain Tech
+  Ecosystem Report 2025* (Dealroom et partenaires publics/privés dont Enisa), source réelle des
+  chiffres de 3,1 Md€ et 125 Md€ de valorisation d'écosystème déjà cités en Section 3.1 (correction
+  d'attribution apportée lors de cette révision).
+- PFR Ventures/Inovo VC, rapport annuel conjoint sur le marché polonais du capital-risque 2025 —
+  co-investissement de PFR Ventures dans 82 des 183 transactions recensées (environ 45 %),
+  illustrant la dépendance structurelle du marché polonais au capital public.
+- Dealroom.co, *Sweden 2024 full report* — seule source identifiée pour le chiffre suédois (2,4
+  Md€, -50 % vs 2023) ; aucune source institutionnelle suédoise équivalente n'a permis de recouper
+  ce chiffre pour cette révision.
 - Bpifrance — Bpifrance Large Venture (134 M€ investis en 2024, +44 %) ; Le Lab Bpifrance (étude
   d'impact interne, mai 2025, effet de levier x6/x9 déclaré) — évaluation non indépendante,
   Bpifrance évaluant sa propre action.
@@ -999,6 +1837,33 @@ recherche indépendants, non par consultation directe des documents primaires (c
   BSPCE ; Allemagne — ZuFinG ; Suède — KPO/QESO ; Espagne — loi 28/2022 ; Pologne — article 24 de
   la loi sur l'impôt sur le revenu ; Roumanie ; États-Unis — QSBS) — non systématiquement
   recoupées entre elles au cours de cette recherche.
+- EY France (« BSPCE et mobilité internationale », 18 septembre 2025), CMS Law France, OCDE
+  (*The Taxation of Employee Stock Options*, 2006) — corroboration juridique/fiscale de l'absence
+  de coordination fiscale intra-UE pour les stock-options, en complément de la source OIM (cf. 7.1).
+- McKinsey, *Global Private Markets Review 2023* ; Bain & Company, *Global Private Equity Report
+  2023* ; CFA Institute (synthèse, mars 2024) — mécanisme de l'effet de dénominateur (denominator
+  effect) sur les engagements des investisseurs institutionnels après 2022, recoupé par trois
+  sources professionnelles indépendantes pour le mécanisme général (non spécifique à l'Europe).
+- S&P Global Market Intelligence (22 mai 2025) — 62 % des fonds de pension mondiaux au-dessus de
+  leur cible d'allocation au capital-investissement à la mi-2025, signe d'une résorption partielle
+  de l'effet de dénominateur.
+- Correlation Ventures (données de marché, financements américains 2004-2018) et Horsley Bridge
+  (portefeuille d'investisseur institutionnel, 1985-2015) — données chiffrées illustrant la loi de
+  puissance des rendements du capital-risque ; données de marché privées non auditables
+  publiquement. Kaplan et Schoar, « Private Equity Performance: Returns, Persistence and Capital »,
+  *Journal of Finance*, 2005 — étude académique à comité de lecture sur la persistance de
+  performance entre fonds.
+- Jefferies, *Global Secondary Market Review* (2025) et Lazard, *Secondary Market Report 2025* —
+  répartition géographique des volumes du marché secondaire GP-led (Amérique du Nord entre deux
+  tiers et quatre cinquièmes du volume mondial selon l'année et la source, contre 15 % à 30 % pour
+  l'Europe) ; deux banques d'affaires concurrentes dont les chiffres précis ne concordent pas mais
+  convergent sur l'ordre de grandeur ; données couvrant l'ensemble du capital-investissement
+  (buyout compris), pas spécifiquement le capital-risque.
+- Goodwin Law (base de données propriétaire de conditions de fonds, 29 novembre 2023) — majorité
+  des fonds de capital-risque américains sans hurdle rate, plus courant hors des États-Unis ; Cooley
+  (« 2026 survey of private fund terms ») — adoption dominante (environ 90 %) du waterfall dit
+  « européen » y compris parmi les fonds américains de l'échantillon, contredisant la nomenclature
+  géographique usuelle.
 
 ### 7.3 Sources [Non vérifiable]
 
@@ -1007,25 +1872,47 @@ recherche indépendants, non par consultation directe des documents primaires (c
   média Follow the Money (ftm.eu), la Commission européenne aurait été incapable de reproduire ce
   chiffre et aurait cessé de le citer proactivement. À ne présenter que sous cette forme narrative.
 - Couple de chiffres « BCE : 0,02 % contre 2 % » d'allocation institutionnelle au capital-risque —
-  n'a pas pu être confirmé avec cette précision décimale.
+  n'a toujours pas pu être confirmé avec cette précision décimale. Une source BCE authentique et
+  datée de 2026, lue directement pour cette révision (cf. 7.1), donne des valeurs différentes et
+  nettement plus resserrées (0,03 % aux États-Unis contre 0,01 % en Europe) : un rapprochement entre
+  ce chiffre non confirmé et la source BCE réelle est plausible mais n'a pas pu être établi comme
+  tel — les deux doivent être traités comme distincts, sans présenter le second comme la correction
+  officielle du premier.
 - Chiffre selon lequel « environ 75 % des délocalisations de start-up européennes se feraient vers
   les États-Unis ».
 - Positionnement intermédiaire d'Atomico dans les comptages de licornes européennes (entre
   PitchBook et Dealroom) — écart non expliqué par les sources consultées.
 - Seuil de salaire du French Tech Visa pour les salariés (environ 39 582 €/an) — non recoupé.
-- Hypothèse selon laquelle un salarié européen changeant de pays de résidence avant la cession de
-  ses titres pourrait perdre le bénéfice de son régime fiscal national d'origine (au regard du
-  règlement (CE) 883/2004, qui ne coordonne que la sécurité sociale, pas la fiscalité) — hypothèse
-  logique plausible, non confirmée par une source dédiée traitant ce cas de figure.
+- Ampleur et effet quantifié du frottement fiscal sur la mobilité intra-UE des salariés détenteurs
+  de stock-options (nombre de salariés concernés, valeur d'equity affectée, effet dissuasif mesuré
+  sur les décisions de mobilité) : le mécanisme juridique sous-jacent (règlement (CE) 883/2004 ne
+  coordonnant que la sécurité sociale, absence de coordination fiscale dédiée) est désormais
+  [Vérifiée - recoupée] pour cette révision (cf. Section 3.2 et 7.1, source OIM), mais son ampleur
+  réelle reste non quantifiée par aucune source identifiée.
+- Chiffre d'un flux net de talents tech entrant en Europe passé d'environ 52 000 (2022) à 26 000
+  (2024), cité par Euronews (29 janvier 2026) en attribuant Interface et Atomico comme sources —
+  l'origine primaire exacte de ce chiffre n'a pas pu être localisée dans les documents Interface
+  consultés directement pour cette révision ; à ne pas citer sans vérification supplémentaire.
 
-### 7.4 Source [Contredite]
+### 7.4 Sources [Contredite]
 
 - Rendement comparé du capital-risque européen et américain : Josh Lerner (CEPR/VoxEU, 2026,
-  données State Street — 8,6 % contre 14,6 % en faveur des États-Unis) contre Cambridge
-  Associates/Invest Europe (2024 — 20,77 %/18,18 % à 10 ans et 16,57 %/16,09 % à 15 ans en faveur
-  de l'Europe). Ces deux jeux de données se contredisent frontalement ; aucune réconciliation
-  méthodologique n'a été identifiée ; aucun des deux chiffrages ne doit être présenté seul comme un
-  fait établi.
+  données State Street — 8,6 % contre 14,6 % en faveur des États-Unis, agrégation pooled toutes
+  cohortes) contre Cambridge Associates/Invest Europe (2024 — 20,77 %/18,18 % à 10 ans et
+  16,57 %/16,09 % à 15 ans en faveur de l'Europe, mais 12,87 %/13,03 % à 20 ans en faveur des
+  États-Unis, par fenêtre glissante). Ces deux jeux de données se contredisent frontalement ; aucune
+  réconciliation méthodologique formelle n'a été publiée par leurs auteurs respectifs ; la Section
+  4.4.3 (nouvelle dans cette révision) détaille plusieurs pistes d'explication plausibles
+  (agrégation depuis l'origine contre fenêtre récente par cohorte, taille d'échantillon très inégale,
+  risque de biais de déclaration volontaire) sans les avoir quantifiées ; aucun des deux chiffrages
+  ne doit être présenté seul comme un fait établi.
+- Financement tech européen en 2025 : PitchBook, publication directe (« Hot or not », 66,2 Md€)
+  contre KPMG *Venture Pulse* (85,3 Md$, texte explicite), alors que KPMG utilise exclusivement des
+  données PitchBook comme fournisseur unique selon sa propre méthodologie. Écart d'environ 9 à 20 %
+  selon le taux de change retenu, sans explication méthodologique publiée identifiée — découverte de
+  cette révision, cf. Section 2.2 et 5.2 pour la discussion de ce schéma comme possible
+  caractéristique structurelle du marché de la donnée sur le capital-risque européen plutôt que
+  comme un accident isolé.
 
 ### 7.5 Sources mentionnées dans le corpus de recherche mais non développées dans le corps du texte
 
@@ -1038,12 +1925,27 @@ signalé explicitement plutôt que comblé par une estimation :
 
 - Köppl, Köppl-Turyna et Christopoulos (2025, *Research Policy*) — étude académique.
 - Bertoni et Tykvová (2015, *Research Policy*) — étude académique.
-- Cour des comptes européenne, rapports spéciaux 17/2019 et 07/2025 — évaluations officielles.
 - KfW (institution de financement public allemande) — associée aux dispositifs de financement de
-  croissance allemands mentionnés en Section 3.1 (Deutschlandfonds, Wachstumsfonds II), sans
-  détail spécifique disponible sur son rôle exact.
+  croissance allemands mentionnés en Section 3.1 (Deutschlandfonds, Wachstumsfonds II), au-delà du
+  *Venture Capital-Dashboard* désormais exploité directement (cf. 7.2).
 - Saminvest / Almi Invest (Suède) — opérateurs publics associés à l'écosystème suédois mentionné
   en Section 3.1, sans détail spécifique disponible.
+- Preqin — projection de croissance annuelle du capital-risque en Asie-Pacifique (10,7 % jusqu'en
+  2029) et de rendement projeté (16,3 % contre 15,6 % en Amérique du Nord) ; donnée prospective et
+  modélisée, non une mesure de volume actuel, et accès limité à des citations secondaires (rapport
+  payant non consulté directement).
+- IT Juzi — rapport 2025 sur le capital-risque corporate chinois identifié mais non accessible dans
+  l'environnement de recherche utilisé pour cette révision.
+- Interface (ex-Stiftung Neue Verantwortung), *« Where is Europe's AI workforce coming from? »*
+  (31 juillet 2024) — mobilité internationale des talents en intelligence artificielle, données
+  LinkedIn ; porte sur l'origine internationale des talents plus que sur les flux strictement
+  intra-UE pertinents pour la Section 3.2.
+
+**Note sur les sources désormais développées dans le corps du texte lors de cette révision** : les
+rapports Quas et al. (précurseur JRC 2021 lu intégralement, cf. 7.2) et les deux rapports spéciaux
+de la Cour des comptes européenne (17/2019 et 07/2025, lus intégralement, cf. 7.1 et Section 6.6bis)
+figuraient dans cette sous-section lors de la version précédente de cette note ; ils en sont retirés
+ici car leur contenu a pu être exploité directement.
 
 ---
 

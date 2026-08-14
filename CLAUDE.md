@@ -1,62 +1,99 @@
-# Projet : note technique sur les mécanismes de co-investissement
+# Projet : analyse du problème (ou non) des scale-up en Europe
 
 ## Objectif final
-Produire un unique fichier `output/co-investment-schemes.md` : une note technique,
+Produire un unique fichier `output/scale-up-europe.md` : une analyse approfondie,
 précise et pédagogique (mais qui reste technique — pas de vulgarisation excessive),
-sur les mécanismes de co-investissement associant investisseurs privés (business
-angels, VC) et fonds publics ou semi-publics.
+sur la question de savoir si l'Europe souffre réellement d'un problème structurel
+de croissance de ses scale-up (passage de start-up à entreprise technologique de
+grande taille), quelles en seraient les causes si le problème est avéré, et dans
+quelle mesure ce diagnostic lui-même est solide.
 
 ## Définition de « terminé » — critères de fin de tâche
-La tâche n'est terminée QUE si `output/co-investment-schemes.md` remplit TOUS
-les critères suivants. Vérifie explicitement chaque case avant de t'arrêter :
+La tâche n'est terminée QUE si `output/scale-up-europe.md` remplit TOUS les
+critères suivants. Vérifie explicitement chaque case avant de t'arrêter :
 
-- [ ] Section 1 — Typologie des mécanismes : fonds de co-investissement dédiés
-      (ex. Angel CoFund britannique), facilités de co-investissement de type EIF,
-      schémas de matching (ex. logique TBAN), co-investissement direct État-investisseur,
-      garanties vs. prise de participation directe.
-- [ ] Section 2 — Logique économique : pourquoi co-investir plutôt que subventionner
-      ou garantir seul (effet de levier, signal de qualité du deal-flow porté par
-      l'investisseur privé, alignement d'intérêts, asymétrie d'information).
-- [ ] Section 3 — Effets observés, appuyés sur des sources identifiées : volume
-      d'investissement additionnel, additionnalité réelle, survie/croissance des
-      entreprises bénéficiaires, effets de « crowding out » ou « crowding in » du
-      capital privé.
-- [ ] Section 4 — Limites et faiblesses : biais de sélection, risque de capture par
-      des acteurs déjà bien connectés, difficulté de mesure de l'additionnalité,
-      hétérogénéité des résultats selon les pays, limites méthodologiques des
-      études elles-mêmes (causalité vs corrélation, absence de groupe de contrôle).
-- [ ] Section 5 — Bibliographie : chaque source listée avec type (étude académique /
-      rapport institutionnel / évaluation officielle), auteur ou institution, année,
-      et un statut : [Vérifiée - recoupée] / [Vérifiée - source unique] / [Non vérifiable].
+- [ ] Section 1 — Cadrage : définition opérationnelle de « scale-up », des
+      indicateurs utilisés pour mesurer le phénomène (levées growth-stage,
+      nombre de licornes/centaures, taux de maintien du siège en Europe), et
+      identification des acteurs qui produisent le diagnostic dominant.
+- [ ] Section 2 — Le diagnostic dominant, avec chiffres sourcés : écart de
+      financement growth-stage Europe vs. États-Unis (et, si les données
+      existent, Asie), évolution dans le temps, écart en nombre d'entreprises
+      devenues des acteurs mondiaux.
+- [ ] Section 3 — Comparaison intra-européenne : hétérogénéité entre
+      Royaume-Uni, France, Allemagne, pays nordiques, Europe du Sud/Est — sur
+      le financement, la fiscalité (stock-options notamment) et la mobilité
+      des talents.
+- [ ] Section 4 — Causes structurelles avancées : fragmentation des marchés de
+      capitaux, faible participation des investisseurs institutionnels
+      (fonds de pension, assureurs — contraintes réglementaires type Solvency
+      II), faiblesse des marchés de sortie (IPO, absence de bourse
+      technologique paneuropéenne profonde), fragmentation réglementaire et
+      fiscale du marché unique. Pour chaque cause, indiquer immédiatement le
+      niveau de preuve disponible (établi / plausible mais peu étayé /
+      contesté).
+- [ ] Section 5 — Contre-argumentaire et mise en question de la prémisse : la
+      thèse du « problème des scale-up » est-elle elle-même bien établie, ou
+      repose-t-elle en partie sur des sources produites par des acteurs ayant
+      intérêt à la démontrer (associations de capital-risque, institutions
+      publiques promouvant leurs propres dispositifs) ? Explications
+      alternatives possibles (taille des marchés domestiques, préférences des
+      fondateurs, culture du risque, définitions favorables aux comparaisons
+      qui font ressortir un écart). Limites méthodologiques transverses
+      (causalité vs corrélation, absence de groupe de contrôle, définitions
+      non harmonisées de « scale-up »/« growth-stage » selon les sources).
+- [ ] Section 6 — Réponses politiques existantes ou proposées (Scale-up Europe
+      initiative, European Tech Champions Initiative/ETCI, InvestEU,
+      recommandations des rapports Draghi et Letta de 2024, proposition de
+      « 28e régime »), avec mention explicite du manque de recul disponible
+      pour évaluer leurs effets à ce stade.
+- [ ] Section 7 — Bibliographie : chaque source listée avec type (étude
+      académique / rapport institutionnel / évaluation officielle / donnée de
+      marché privée), auteur ou institution, année, et un statut :
+      [Vérifiée - recoupée] / [Vérifiée - source unique] / [Non vérifiable],
+      avec mention des conflits d'intérêt identifiés le cas échéant.
 
-Règle absolue : toute affirmation empirique (chiffre, résultat d'étude, effet causal)
-doit être rattachée à une source identifiable. Si elle n'a pas pu être recoupée par
-une deuxième source, elle doit être signalée explicitement comme non confirmée
-plutôt que présentée comme un fait établi. Aucune estimation inventée ne doit
-apparaître sans être signalée comme telle.
+Règle absolue : toute affirmation empirique (chiffre, résultat d'étude, effet
+causal) doit être rattachée à une source identifiable. Si elle n'a pas pu être
+recoupée par une deuxième source, elle doit être signalée explicitement comme
+non confirmée plutôt que présentée comme un fait établi. Aucune estimation
+inventée ne doit apparaître sans être signalée comme telle. Tout point que
+l'agent `critique` a maintenu comme non résolu doit apparaître comme tel dans
+le document, pas comme un fait établi.
 
 ## Méthode de travail
-1. Décompose le sujet en sous-thèmes (par mécanisme, par pays/juridiction, ou par
-   type d'effet étudié) et délègue la recherche documentaire en parallèle au
-   sous-agent `chercheur-thematique`, un sous-agent par sous-thème.
+1. Décompose le sujet en sous-thèmes (par cause structurelle, par pays/
+   juridiction, ou par indicateur chiffré) et délègue la recherche en
+   parallèle : `chercheur-thematique` pour les sous-thèmes thématiques,
+   `comparateur-pays` pour les axes de comparaison internationale,
+   `analyste-donnees` pour la réconciliation des séries chiffrées entre
+   sources divergentes.
 2. Avant d'intégrer une affirmation chiffrée ou un résultat d'étude dans le
    document, fais-la valider par le sous-agent `verificateur-sources`.
-3. Avant de considérer une section comme terminée, fais-la challenger par le
-   sous-agent `critique` (angles morts, contre-arguments, limites méthodologiques).
-4. Une fois les sections validées et challengées, confie l'assemblage final au
-   sous-agent `redacteur-pedagogique`.
-5. Style : technique mais pédagogique — définir chaque terme technique la première
-   fois qu'il apparaît, illustrer chaque mécanisme abstrait par un exemple concret
-   et sourcé, ne pas reléguer les limites en fin de document uniquement (les
-   indiquer aussi juste après chaque mécanisme présenté).
-6. N'écris `output/co-investment-schemes.md` qu'une fois tous les critères de la
+3. Fais intervenir le sous-agent `critique` tôt et souvent — sur les
+   synthèses brutes autant que sur les sections rédigées — en commençant
+   systématiquement par la remise en cause de la prémisse du sujet. Relaie
+   ses objections précises vers l'agent concerné (`chercheur-thematique`,
+   `comparateur-pays`, `analyste-donnees` ou `verificateur-sources`) et
+   rapporte-lui la réponse pour qu'il juge si l'objection est levée ou doit
+   être signalée comme non résolue dans le document.
+4. Une fois les sections validées et challengées, confie l'assemblage final
+   au sous-agent `redacteur-pedagogique`.
+5. Style : technique mais pédagogique — définir chaque terme technique la
+   première fois qu'il apparaît, illustrer chaque cause structurelle par un
+   exemple concret et sourcé, ne pas reléguer les limites et contre-arguments
+   en fin de document uniquement (les indiquer aussi juste après chaque
+   élément du diagnostic présenté).
+6. N'écris `output/scale-up-europe.md` qu'une fois tous les critères de la
    checklist ci-dessus remplis. Arrête-toi ensuite — ne poursuis pas au-delà.
 
 ## Contexte (pour information, ne pas dupliquer inutilement dans le document)
-Ce travail s'inscrit dans une réflexion plus large sur le financement des
-start-ups et scale-ups en Europe (accréditation des business angels, dette
-venture, ETCI). Le document ne doit pas se limiter au cas européen si des
-schémas pertinents existent ailleurs (ex. Enterprise Investment Scheme / SEIS
-au Royaume-Uni, dispositifs asiatiques), mais doit rester centré sur le
-mécanisme de co-investissement lui-même plutôt que sur la fiscalité incitative
-prise isolément.
+Ce travail s'inscrit dans la même réflexion que le projet co-investissement
+(financement des start-ups et scale-ups en Europe, accréditation des business
+angels, dette venture, ETCI), mais traite la question en amont : y a-t-il
+réellement un problème de croissance des scale-up en Europe, et si oui de
+quelle nature ? Le document ne doit pas se limiter au financement au sens
+strict si d'autres facteurs structurels sont pertinents (fiscalité, mobilité
+des talents, marchés de sortie, fragmentation réglementaire), mais doit
+rester centré sur le diagnostic du problème lui-même plutôt que sur le détail
+des mécanismes de financement (traités dans le projet co-investissement).

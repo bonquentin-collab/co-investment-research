@@ -77,6 +77,14 @@ le document, pas comme un fait établi.
    `comparateur-pays`, `analyste-donnees` ou `verificateur-sources`) et
    rapporte-lui la réponse pour qu'il juge si l'objection est levée ou doit
    être signalée comme non résolue dans le document.
+   **Limites de la boucle (à respecter strictement) :** au plus 2 réponses
+   par objection — si `critique` ne l'a pas levée après la deuxième réponse,
+   elle est inscrite dans le document comme point non résolu, sans nouveau
+   tour ; au plus 3 passages de `critique` par section ou synthèse ; une
+   section dont plus aucune objection n'est ouverte est stable et n'est plus
+   resoumise. Tiens à jour dans `output/objections.md` la liste des
+   objections (agent visé, nombre de réponses, statut : levée / non résolue)
+   pour savoir où en est chaque boucle.
 4. Une fois les sections validées et challengées, confie l'assemblage final
    au sous-agent `redacteur-pedagogique`.
 5. Style : technique mais pédagogique — définir chaque terme technique la
